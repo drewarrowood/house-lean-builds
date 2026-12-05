@@ -100,14 +100,15 @@
 </article>
 
 <article class="card" id="lemay">
-<h3>2. LeMay — one radius, two fuel figures</h3>
-<p>Source: <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/HouseLeanBuilds/LeMay/CombatRadius.lean">HouseLeanBuilds/LeMay/CombatRadius.lean</a>. Axioms: <a href="axioms/lemay.txt">lemay.txt</a>.</p>
+<h3>2. LeMay — two fuel figures, and a steady wind</h3>
+<p>Source: <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/HouseLeanBuilds/LeMay/CombatRadius.lean">HouseLeanBuilds/LeMay/CombatRadius.lean</a> and <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/HouseLeanBuilds/LeMay/Wind.lean">HouseLeanBuilds/LeMay/Wind.lean</a>. Axioms: <a href="axioms/lemay.txt">lemay.txt</a>.</p>
 <p>The model is one burn rate, one speed, a reserve held back, and an out-and-back:</p>
 <pre>radius = ((fuel − 475 · 40/60) · 220) / (2 · 475)</pre>
 <p>Cited inputs, from The 6th Bomb Group, <a href="http://philcrowther.com/6thBG/6bgb29_perf.html">B-29 Performance</a>, a secondary compilation rather than a Boeing flight-test report: 6,940 US gallons, 475 gallons per hour, 220 miles per hour, 40 minute reserve. That page prints a radius of 1,535 miles. The exact value of this model is <code>1533 + 47/57</code> miles. <code>cited_ne_rounded_headline</code> rejects 1,535.</p>
 <p>Capacity context, not used as the input: Joe Baugher, <a href="https://www.aircraftinformation.info/JB_AIF/usaf_bombers/b29_3.html">Boeing B-29</a> (8,168 gallons early, 9,438 with center-section tanks); Kent G. Budge, <a href="https://kgbudge.com/pwencycl/B/-/B-29_Superfortress.htm">Pacific War Encyclopedia, B-29 Superfortress</a> (8,198 early, 9,548 later); a 1950 sheet transcribed at <a href="https://nuclearcompanion.com/data/boeing-b-29-superfortress-specifications-1950/">nuclearcompanion.com</a> (a different profile, 1,843 nautical miles). The false figure, 5,000 gallons, is invented.</p>
-<p class="shows"><strong>Shows.</strong> Both fuel numbers produce a proved equation. The <code>Nat</code> forms (<code>cited_nat</code>, <code>false_nat</code>) depend on no axioms. The <code>ℚ</code> forms proved by <code>norm_num</code> depend on <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>.</p>
-<p class="hides"><strong>Does not show.</strong> How much fuel a B-29 carried, or that the single-rate model is a flight plan. Wind, climb, altitude, and bomb load are omitted. Changing 6,940 to 5,000 does not make the build fail.</p>
+<p><code>Wind.lean</code> puts one wind back in. Endurance <code>T &gt; 0</code> is the usable fuel of that same model, true airspeed <code>v &gt; 0</code>, and a steady along-track wind <code>0 ≤ w &lt; v</code>. Outbound groundspeed is <code>v − w</code> and the return is <code>v + w</code>. The radius is the distance <code>d</code> with <code>d/(v−w) + d/(v+w) = T</code>, which equals <code>T·(v² − w²)/(2·v)</code>. Swapping the legs does not change it. It is at most the still-air radius <code>T·v/2</code>, equal only when <code>w = 0</code>, and it falls strictly as <code>w</code> grows on <code>[0, v)</code>. At <code>w = 0</code> the formula is <code>combatRadius</code>. The worked wind is 40 miles per hour, an illustrative figure, not a 1944–45 measurement. High-altitude winds over Japan in 1944–45 troubled XXI Bomber Command; this file does not measure them.</p>
+<p class="shows"><strong>Shows.</strong> Both fuel numbers produce a proved equation. The <code>Nat</code> forms (<code>cited_nat</code>, <code>false_nat</code>, and the wind identities <code>endurance_cited_nat</code> and <code>illustrative_wind_nat</code>) depend on no axioms. The <code>ℚ</code> forms depend on <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>. On the cited endurance and 220 mph, the illustrative 40 mph wind gives <code>1483 + 25/209</code> miles, shorter than <code>1533 + 47/57</code>.</p>
+<p class="hides"><strong>Does not show.</strong> How much fuel a B-29 carried, or that either model is a flight plan. Lean checks the steps, not the model, the premises, or the data. The wind argument assumes a steady along-track wind, constant airspeed and burn, no climb, no crosswind, and no weight change. Changing 6,940 to 5,000 does not make the fuel build fail.</p>
 </article>
 
 <article class="card" id="newton">
@@ -178,7 +179,7 @@ GodFreedomImmortality.ImmortalityPostulate</pre>
 <p>These files are the <code>#print axioms</code> text, plus a mark for the three standard axioms and a column for anything else. They are checked on every build.</p>
 <ul>
   <li><a href="axioms/crowley.txt">Crowley</a> — bijections. Choice does not appear. The identity uses nothing.</li>
-  <li><a href="axioms/lemay.txt">LeMay</a> — <code>Nat</code> identities use nothing; <code>norm_num</code> on <code>ℚ</code> uses all three.</li>
+  <li><a href="axioms/lemay.txt">LeMay</a> — <code>Nat</code> identities use nothing; the <code>ℚ</code> proofs, fuel and wind, use all three.</li>
   <li><a href="axioms/mozart.txt">Mozart</a> — <code>propext</code> only.</li>
   <li><a href="axioms/newton.txt">Newton</a> — all three, on the calculus and on the structure projections.</li>
   <li><a href="axioms/god-freedom-immortality.txt">God, freedom, immortality</a> — the real package, every theorem. No added axiom. Two postulate-shaped definitions.</li>
