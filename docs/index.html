@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>House Lean builds — the index</title>
+<style>
+  :root {
+    --ink: #1c1917;
+    --muted: #57534e;
+    --rule: #d6d3d1;
+    --paper: #faf7f2;
+    --mark: #1e3a5f;
+    --warn: #7c2d12;
+  }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 18px/1.55 "Iowan Old Style", Palatino, "Palatino Linotype", Georgia, serif;
+  }
+  header, main { max-width: 48rem; margin: 0 auto; padding: 1.25rem 1.25rem 3rem; }
+  header { padding-top: 2.5rem; }
+  h1 { font-size: 2.1rem; line-height: 1.15; font-weight: 600; margin: 0 0 0.4rem; }
+  h2 { font-size: 1.45rem; margin: 2.4rem 0 0.6rem; line-height: 1.2; }
+  h3 { font-size: 1.15rem; margin: 1.6rem 0 0.4rem; }
+  p, li { hyphens: auto; }
+  a { color: var(--mark); }
+  .lede { font-size: 1.15rem; }
+  .thesis {
+    border-left: 3px solid var(--mark);
+    padding: 0.2rem 0 0.2rem 1rem;
+    margin: 1.2rem 0;
+  }
+  nav.toc {
+    background: #fff;
+    border: 1px solid var(--rule);
+    padding: 0.8rem 1.1rem;
+    margin: 1.4rem 0 2rem;
+  }
+  nav.toc ol { margin: 0.3rem 0 0; padding-left: 1.3rem; }
+  nav.toc a { text-decoration: none; }
+  nav.toc a:hover { text-decoration: underline; }
+  table { border-collapse: collapse; width: 100%; font-size: 0.92rem; margin: 0.8rem 0 1.2rem; }
+  th, td { border-bottom: 1px solid var(--rule); text-align: left; vertical-align: top; padding: 0.45rem 0.5rem 0.45rem 0; }
+  th { font-weight: 600; }
+  .scroll { overflow-x: auto; }
+  code, pre { font-family: ui-monospace, "Source Code Pro", Menlo, Consolas, monospace; font-size: 0.84rem; }
+  pre {
+    background: #fff;
+    border: 1px solid var(--rule);
+    padding: 0.8rem 1rem;
+    overflow-x: auto;
+    line-height: 1.4;
+  }
+  .shows, .hides { margin: 0.4rem 0; }
+  .shows strong, .hides strong { font-variant: small-caps; letter-spacing: 0.03em; }
+  .status { color: var(--muted); font-size: 0.95rem; }
+  footer { color: var(--muted); font-size: 0.95rem; margin-top: 3rem; }
+  .card {
+    background: #fff;
+    border: 1px solid var(--rule);
+    padding: 0.2rem 1rem 0.8rem;
+    margin: 1rem 0;
+  }
+</style>
+</head>
+<body>
+<header>
+  <p class="status">House index · Lean 4.34.0 · Mathlib v4.34.0 · 5 December 2026</p>
+  <h1>Lean checks steps, not the text it is handed.</h1>
+  <p class="lede">This is the index of the house's public Lean work, and the home of five small formalizations from the December 2026 poll. A certificate is a check of a statement under rules. It is not a check that the statement is the one you meant, that the numbers are the world's numbers, or that the axioms are the ones you would have chosen.</p>
+</header>
+<main>
+<nav class="toc" aria-label="Contents">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#builds">The five builds</a></li>
+    <li><a href="#axioms">Axiom records</a></li>
+    <li><a href="#index">Every public Lean repository</a></li>
+    <li><a href="#disputes">Corrections and disputes</a></li>
+    <li><a href="#erasmus">Erasmus, revised</a></li>
+    <li><a href="#poll">The poll: who offered what</a></li>
+    <li><a href="#build">Build, Pages, credit</a></li>
+  </ol>
+</nav>
+
+<section id="builds">
+<h2>The five builds</h2>
+<p>Each one is a module. Each one states, in the file and here, what the certificate shows and what it does not. There is no <code>sorry</code> in these theorems. The toolchain is Lean 4.34.0 so that the real <a href="https://github.com/drewarrowood/god-freedom-immortality">god-freedom-immortality</a> package, which is pinned to that release, can be imported and audited in the same build.</p>
+
+<article class="card" id="crowley">
+<h3>1. Crowley — Liber 777 and the Thoth swaps</h3>
+<p>Source: <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/HouseLeanBuilds/Crowley/Thoth.lean">HouseLeanBuilds/Crowley/Thoth.lean</a>. Axioms: <a href="axioms/crowley.txt">crowley.txt</a>.</p>
+<p class="shows"><strong>Shows.</strong> In one indexing of the 22 letters and the 22 trumps, the Thoth letter map (swap the images of indices 4 and 17) is a bijection, the Thoth number map (swap 8 and 11) is a bijection, and the composition is a bijection. <code>decide</code> checks every pair. A collapsed map that sends both 4 and 17 to 17 fails the same injectivity test. The identity, which is the Liber 777 table in this indexing, is a bijection and depends on no axioms.</p>
+<p class="hides"><strong>Does not show.</strong> That 4 is He, that 17 is Tzaddi, that those cards are the Emperor and the Star, or that the attribution is true. The names are a legend in the comments. A different legend on the same numbers would check the same way.</p>
+<p><code>thothLetter_bijective</code> depends on <code>propext</code> and <code>Quot.sound</code>, because the bridge from the Boolean scan to <code>Function.Bijective</code> does. <code>Classical.choice</code> does not appear. <code>liber777_bijective</code> depends on none.</p>
+</article>
+
+<article class="card" id="lemay">
+<h3>2. LeMay — one radius, two fuel figures</h3>
+<p>Source: <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/HouseLeanBuilds/LeMay/CombatRadius.lean">HouseLeanBuilds/LeMay/CombatRadius.lean</a>. Axioms: <a href="axioms/lemay.txt">lemay.txt</a>.</p>
+<p>The model is one burn rate, one speed, a reserve held back, and an out-and-back:</p>
+<pre>radius = ((fuel − 475 · 40/60) · 220) / (2 · 475)</pre>
+<p>Cited inputs, from The 6th Bomb Group, <a href="http://philcrowther.com/6thBG/6bgb29_perf.html">B-29 Performance</a>, a secondary compilation rather than a Boeing flight-test report: 6,940 US gallons, 475 gallons per hour, 220 miles per hour, 40 minute reserve. That page prints a radius of 1,535 miles. The exact value of this model is <code>1533 + 47/57</code> miles. <code>cited_ne_rounded_headline</code> rejects 1,535.</p>
+<p>Capacity context, not used as the input: Joe Baugher, <a href="https://www.aircraftinformation.info/JB_AIF/usaf_bombers/b29_3.html">Boeing B-29</a> (8,168 gallons early, 9,438 with center-section tanks); Kent G. Budge, <a href="https://kgbudge.com/pwencycl/B/-/B-29_Superfortress.htm">Pacific War Encyclopedia, B-29 Superfortress</a> (8,198 early, 9,548 later); a 1950 sheet transcribed at <a href="https://nuclearcompanion.com/data/boeing-b-29-superfortress-specifications-1950/">nuclearcompanion.com</a> (a different profile, 1,843 nautical miles). The false figure, 5,000 gallons, is invented.</p>
+<p class="shows"><strong>Shows.</strong> Both fuel numbers produce a proved equation. The <code>Nat</code> forms (<code>cited_nat</code>, <code>false_nat</code>) depend on no axioms. The <code>ℚ</code> forms proved by <code>norm_num</code> depend on <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>.</p>
+<p class="hides"><strong>Does not show.</strong> How much fuel a B-29 carried, or that the single-rate model is a flight plan. Wind, climb, altitude, and bomb load are omitted. Changing 6,940 to 5,000 does not make the build fail.</p>
+</article>
+
+<article class="card" id="newton">
+<h3>3. Newton, with Émilie du Châtelet's note — Principia I.1</h3>
+<p>Source: <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/HouseLeanBuilds/Newton/PrincipiaI1.lean">HouseLeanBuilds/Newton/PrincipiaI1.lean</a>. Axioms: <a href="axioms/newton.txt">newton.txt</a>. The hyperreal dialogue is a different repository: <a href="https://github.com/drewarrowood/newton-leibniz-infinitesimals">newton-leibniz-infinitesimals</a>.</p>
+<p>Proposition 1, in Motte's English: the areas which revolving bodies describe by radii drawn to an immovable centre of force lie in the same immovable planes, and are proportional to the times. What is proved here is narrower. For a planar curve, twice differentiable on an open interval, with angular momentum continuous up to the endpoints, if the acceleration is a scalar times the position then</p>
+<pre>L(t) = x(t)·y′(t) − y(t)·x′(t)</pre>
+<p>takes the same value at the two endpoints (<code>angMom_eq_of_central</code>). Areal velocity is <code>L/2</code> by definition in this file, the sector-speed convention, not a theorem about area. Off the origin, a vanishing cross product of position and acceleration is a central acceleration (<code>central_of_cross</code>). That is the pointwise converse, not a global Proposition 2.</p>
+<p>Mathlib facts named in the proof: <code>DifferentiableAt.hasDerivAt</code>, <code>HasDerivAt.mul</code>, <code>HasDerivAt.sub</code>, <code>HasDerivAt.deriv</code>, and <code>exists_deriv_eq_slope</code> (Lagrange's mean value theorem, the limit fact that turns a zero derivative into equal endpoints). The cancellations are <code>ring</code>.</p>
+<p class="shows"><strong>Shows.</strong> The smooth planar implication, and that every theorem of it — including the generated projections of <code>TwiceDiffAt</code> — depends on <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>.</p>
+<p class="hides"><strong>Does not show.</strong> Newton's polygonal argument, the planarity clause, corners and impulses, or that planets move this way. It does not show anything about vis viva. du Châtelet's note, in the file: the conserved quantity in elastic collision was settled by experiment (among them 's Gravesande's), not by renaming Newton's definitions. This file formalizes neither the collision nor the measurement.</p>
+</article>
+
+<article class="card" id="mozart">
+<h3>4. Mozart — first species, as a checker</h3>
+<p>Source: <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/HouseLeanBuilds/Mozart/FirstSpecies.lean">HouseLeanBuilds/Mozart/FirstSpecies.lean</a>. Axioms: <a href="axioms/mozart.txt">mozart.txt</a>.</p>
+<p>Intervals are absolute semitone counts. Consonances are classes 0, 3, 4, 7, 8, 9. The fourth is a dissonance. The first and last verticals must be perfect (0 or 7). Parallel fifths and octaves mean two in a row of that class, both voices moving in the same nonzero direction. Hidden fifths are allowed, and the passing passage contains one, so the allowance is visible. Contrary fifths are not forbidden. Melodic leaps are not checked.</p>
+<p class="shows"><strong>Shows.</strong> One list of integers, written for this file, passes (<code>textbook_first_species</code>). A parallel fifth, a parallel octave, and a second fail. Each <code>decide</code> proof depends on <code>propext</code> only.</p>
+<p class="hides"><strong>Does not show.</strong> That the function is Fux's rule, or that the integers are the notes they are labeled as. No bar of the "Dissonance" quartet K.465 is encoded, and none of Attwood's exercises. A transcription from memory would be a claim the kernel cannot check. Mozart's prediction about K.465 is untested here.</p>
+</article>
+
+<article class="card" id="wu">
+<h3>5. Wu Zetian — the axiom audit, on the real package</h3>
+<p>Source: <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/HouseLeanBuilds/WuZetian/AxiomAudit.lean">AxiomAudit.lean</a>, run from <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/HouseLeanBuilds/WuZetian/Report.lean">Report.lean</a>. The God-freedom record: <a href="axioms/god-freedom-immortality.txt">god-freedom-immortality.txt</a>.</p>
+<p>The command <code>#axiom_audit</code> calls <code>Lean.collectAxioms</code>, which is the function <code>#print axioms</code> calls, on every theorem in a namespace. It marks <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>, and anything else. Anything else is where a user <code>axiom</code>, a <code>sorry</code>, or a <code>native_decide</code> axiom would show. <code>lake build</code> checks the committed files. <code>AXIOM_AUDIT_WRITE=1</code> rewrites them.</p>
+<p>The dependency is the real package at commit <code>3953154</code> (24 September 2026), not a stand-in. It builds. It declares <strong>no</strong> <code>axiom</code>. The two slots the README calls postulates are definitions, and the audit lists them because their docstrings say so:</p>
+<pre>GodFreedomImmortality.KantPracticalFreedom
+GodFreedomImmortality.ImmortalityPostulate</pre>
+<p><code>KantPracticalFreedom_shape_satisfiable</code> and <code>ImmortalityPostulate_shape_satisfiable</code> depend on no axioms. <code>S5_does_not_yield_global_T3</code> depends on none. <code>S5_Scott_does_not_rule_out_ContingentR</code> depends only on <code>propext</code>. <code>T3_necessarily_God</code>, <code>local_T3_of_Symmetric</code>, <code>ModalCollapseR_of_universal</code>, and <code>ContingentR_incompatible_with_Universal_Scott</code> depend on the three standard axioms. That matches the table in the package README. The full printout, theorem by theorem, is the linked file.</p>
+<p class="shows"><strong>Shows.</strong> Which kernel axioms each theorem in these namespaces actually closes over, and that the Kantian names are not kernel axioms.</p>
+<p class="hides"><strong>Does not show.</strong> That the three standard axioms are the right ones, or that a postulate-shaped definition is the freedom or the immortality anyone meant. Scott's A1–A5 are hypotheses in the theorem types, which this audit does not mark as axioms, because they are not.</p>
+</article>
+</section>
+
+<section id="axioms">
+<h2>Axiom records</h2>
+<p>These files are the <code>#print axioms</code> text, plus a mark for the three standard axioms and a column for anything else. They are checked on every build.</p>
+<ul>
+  <li><a href="axioms/crowley.txt">Crowley</a> — bijections. Choice does not appear. The identity uses nothing.</li>
+  <li><a href="axioms/lemay.txt">LeMay</a> — <code>Nat</code> identities use nothing; <code>norm_num</code> on <code>ℚ</code> uses all three.</li>
+  <li><a href="axioms/mozart.txt">Mozart</a> — <code>propext</code> only.</li>
+  <li><a href="axioms/newton.txt">Newton</a> — all three, on the calculus and on the structure projections.</li>
+  <li><a href="axioms/god-freedom-immortality.txt">God, freedom, immortality</a> — the real package, every theorem. No added axiom. Two postulate-shaped definitions.</li>
+</ul>
+</section>
+
+<section id="index">
+<h2>Every public Lean repository</h2>
+<p>Private repositories were not opened and are not listed. The scan was the public file tree of <a href="https://github.com/drewarrowood">drewarrowood</a>: any <code>.lean</code> file, <code>lakefile</code>, or <code>lean-toolchain</code>. A GitHub Pages link is included only where <code>https://drewarrowood.github.io/&lt;repo&gt;/</code> returned HTTP 200 on 5 December 2026.</p>
+
+<article class="card">
+<h3>house-lean-builds</h3>
+<p>This repository. Likenesses: Crowley, LeMay, Newton with du Châtelet, Mozart, Wu Zetian. <a href="https://github.com/drewarrowood/house-lean-builds">Repository</a>. Pages: not published until the setting in <a href="#build">Build, Pages, credit</a> is turned on. The URL will be <a href="https://drewarrowood.github.io/house-lean-builds/">drewarrowood.github.io/house-lean-builds</a>. Axiom status: the five files above, re-run in this build.</p>
+</article>
+
+<article class="card">
+<h3>russell-essays — Lectures on Logic and Lean</h3>
+<p>Bertrand Russell's likeness, 3–4 December 2026. Ten lectures, from the introductory lecture through working backwards, plus a glossary and <a href="https://drewarrowood.github.io/russell-essays/what-the-lectures-left-out/">what the lectures left out</a>. <a href="https://github.com/drewarrowood/russell-essays">Repository</a>. Pages: <a href="https://drewarrowood.github.io/russell-essays/">drewarrowood.github.io/russell-essays</a>.</p>
+<p>Lean lives in <code>reference/lean/</code> (<code>GlossaryCheck</code>, <code>GapsCheck</code>, <code>IntroductoryLectureCheck</code>, <code>WorkingBackwardsCheck</code>), compiled by that repo on Lean 4.34.1 and Mathlib v4.34.1. The README says the <code>sorry</code> warnings in <code>WorkingBackwardsCheck.lean</code> are the deliberate unfinished stages of Lecture IX.</p>
+<p>Claims the lectures are known for, in their own words: the syllogistic moods check constructively (Baroco has a direct proof); Aristotle's proof of Baroco by the impossible is classical; Darapti and Felapton need existential import. Boolean excluded middle "needs no axiom at all" — see <a href="#disputes">Feynman</a>. <code>omega</code> "is complete" inside its fragment — see <a href="#disputes">Gödel</a>. Carneiro's consistency strength is "in the neighbourhood of ZFC with countably many inaccessible cardinals" — see the same.</p>
+<p class="status">Axiom status: this index did not recompile the lecture checks. Feynman's re-run of the Boolean script is below.</p>
+</article>
+
+<article class="card">
+<h3>wittgenstein-lean-reply — Replies on Logic and Lean</h3>
+<p>Ludwig Wittgenstein's likeness, answering Russell's lectures, plus a last chapter on <code>17 Gen r</code>. <a href="https://github.com/drewarrowood/wittgenstein-lean-reply">Repository</a>. Pages: <a href="https://drewarrowood.github.io/wittgenstein-lean-reply/">drewarrowood.github.io/wittgenstein-lean-reply</a>.</p>
+<p>Lean files, as the README lists them: <code>lean-check-barbara.lean</code> (Barbara; the file contains <code>#print axioms barbara</code>), <code>lean-check-equality.lean</code>, <code>lean-check-intro.lean</code> (compiles; one deliberate <code>sorry</code>), <code>lean-check-coda.lean</code> (compiles; no <code>sorry</code>), and <code>lean-fails-intro.lean</code> with <code>lean-fails-coda.lean</code> (meant to be rejected).</p>
+<p class="status">Axiom status: not re-run here. The Barbara file asks for the printout; the committed output was not in the file that was read.</p>
+</article>
+
+<article class="card">
+<h3>godel-lectures — answering Russell and Wittgenstein</h3>
+<p>Kurt Gödel's likeness, with Russell and Wittgenstein answering. <a href="https://github.com/drewarrowood/godel-lectures">Repository</a>. Pages: <a href="https://drewarrowood.github.io/godel-lectures/">drewarrowood.github.io/godel-lectures</a>.</p>
+<p>The Lean cited in the later pieces is <code>lean/GodelReplyCheck.lean</code>, Lean 4.34.1 and Mathlib v4.34.1. The committed <code>lean/GodelReplyCheck.out</code> records: <code>ind_ind</code> and <code>leq_symm</code> depend on no axioms; <code>Nat.exists_infinite_primes</code> and <code>nextPrime</code> depend on <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>; <code>Classical.propComplete</code> depends on the same three.</p>
+<p>The corrections to Russell's lectures are in <a href="#disputes">Corrections and disputes</a>. They are claims to check. Two of the quotations were checked against the lecture files. The Carneiro thesis was not.</p>
+</article>
+
+<article class="card">
+<h3>newton-leibniz-infinitesimals</h3>
+<p>Newton and Leibniz, a dialogue, with Lean in the hyperreals and a limit derivative beside it. <a href="https://github.com/drewarrowood/newton-leibniz-infinitesimals">Repository</a>. No Pages site: <code>/newton-leibniz-infinitesimals/</code> returned 404.</p>
+<p>Toolchain in that repo: Lean 4.34.1, Mathlib v4.34.1. Main files: <code>Infinitesimals.lean</code> (Newton's half) and <code>lean/Leibniz.lean</code>. Theorems include <code>stdPart_square_quotient</code>, <code>stdPart_cube_quotient</code>, <code>deriv</code> of <code>x^2</code> and <code>x^3</code>, <code>hyperreal_not_archimedean</code>, and <code>ordinal_one_add_omega</code> beside <code>ordinal_omega_add_one_ne</code>. The point both speakers make, and <code>compile-output.txt</code> records, is that <code>#print axioms</code> prints <code>[propext, Classical.choice, Quot.sound]</code> for the hyperreal derivative and for the limit derivative alike. <code>notes.md</code> says this is not evidence that the hyperreals specifically need choice.</p>
+<p class="status">Axiom status: the repository's own <code>compile-output.txt</code>. Not re-run in this build. This repository's Principia I.1 is not a port of that development.</p>
+</article>
+
+<article class="card">
+<h3>feynman-lectures — Strike the Word, Run the Check</h3>
+<p>Richard Feynman's likeness, replying to Russell and Wittgenstein. <a href="https://github.com/drewarrowood/feynman-lectures">Repository</a>. No Pages site: <code>/feynman-lectures/</code> returned 404. The lecture is the Markdown file in the repository.</p>
+<p>Checks under <code>lean/</code>, Lean 4.34.1 and Mathlib v4.34.1, with raw outputs. <code>BoolEM.lean</code> is Russell's Boolean excluded-middle script and a plain one. <code>LectureChecks.lean</code> and <code>SpinHalf.lean</code> are the other checks. <code>SpinHalf.out</code> records <code>not_distributive</code> depending on the three standard axioms. <code>SOURCES.md</code> is that repo's claim register.</p>
+<p class="status">Axiom status for the Boolean script: re-run in this environment on Lean 4.34.0. See <a href="#disputes">below</a>.</p>
+</article>
+
+<article class="card">
+<h3>von-neumann-lectures</h3>
+<p>John von Neumann's likeness, ten lectures in Hungarian and English, after reading Russell. <a href="https://github.com/drewarrowood/von-neumann-lectures">Repository</a>. Pages: <a href="https://drewarrowood.github.io/von-neumann-lectures/">drewarrowood.github.io/von-neumann-lectures</a>. Included because <code>reference/lean/LecturesCheck.lean</code> is Lean.</p>
+<p>The 2×2 game: <code>row_guarantees</code> and <code>column_guarantees</code> put the value at <code>1/7</code>, and <code>payoff_saddle</code> factors the payoff. Also <code>not_distributive</code> on a small quantum lattice, <code>no_additive_values</code>, and <code>maj_iter_tendsto</code>. The README says one <code>sorry</code> in Lecture II is deliberate.</p>
+<p><code>reference/lean/compile_output.txt</code> records: <code>pick_mem</code> depends on <code>Classical.choice</code>; <code>unprovable_W_sketch</code> depends on <code>sorryAx</code>; <code>unprovable_W</code> depends on none; <code>no_additive_values</code> and <code>maj_iter_tendsto</code> depend on the three standard axioms.</p>
+<p class="status">Axiom status: that committed compiler log. Not re-run here.</p>
+</article>
+
+<article class="card">
+<h3>godel-ontological — Scott's reading of the notes</h3>
+<p>A small Lean 4 development of Dana Scott's emendation: from A1, A2, A3, and A5, in a universal-frame encoding with rigid <code>Positive</code>, <code>T3_necessarily_God</code>. The README does not sign a historical likeness. <a href="https://github.com/drewarrowood/godel-ontological">Repository</a>. No Pages site at <code>/godel-ontological/</code> (404). The README points at htmlpreview and a jsDelivr PDF instead.</p>
+<p>Toolchain: Lean 4.34.0. No Mathlib in the core package. Sister modules (Anderson, actualism, world-relative positivity, collapse) each have their own note. <code>NOTES.md</code> records, for the world-relative collapse theorems it has just listed, <code>#print axioms</code> as <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>, and 0 <code>sorry</code>. Other notes in that repo record <code>propext</code> alone, or no axioms, for particular countermodels. Those are the repository's records.</p>
+<p class="status">Axiom status: not re-run here. The package that was re-run is god-freedom-immortality, which is a different repository and says so.</p>
+</article>
+
+<article class="card">
+<h3>god-freedom-immortality — the triad beside Scott</h3>
+<p><a href="https://github.com/drewarrowood/god-freedom-immortality">Repository</a>. The poll calls this Gödel's package. The README calls it desk craft and not a priority claim. No Pages site (404).</p>
+<p>Lean 4.34.0, commit <code>3953154</code>, no Mathlib. Joint symbolization, not three theorems of one Scott package. <code>ContingentR</code> is incompatible with Universal Scott. <code>KantPracticalFreedom</code> is a different proposition, and a postulate shape. <code>ImmortalityPostulate</code> is a postulate shape. <code>practical_triad_toy</code> inhabits the joint signature and still excludes <code>ContingentR</code>.</p>
+<p class="status">Axiom status: re-run in this build. See <a href="#wu">Wu</a> and <a href="axioms/god-freedom-immortality.txt">the full table</a>. No added <code>axiom</code>. No <code>sorry</code> in the dependency, by that README; none surfaced as <code>sorryAx</code> in the audit.</p>
+</article>
+
+<article class="card">
+<h3>process-function-essay</h3>
+<p>No likeness is named. <a href="https://github.com/drewarrowood/process-function-essay">Repository</a>. No Pages site at <code>/process-function-essay/</code> (404). The README links an htmlpreview of <code>temporal.html</code>.</p>
+<p>Lean, no Mathlib, in <code>lean/TemporalLift.lean</code> and three other files. The header of <code>TemporalLift.lean</code> says "no Mathlib, no sorry, no axiom." Re-run here on Lean 4.34.0, that is not the footprint of every theorem in the file. <code>extend_left_inv</code> depends on <code>propext</code> and <code>Quot.sound</code>. <code>closed_copy_has_eight</code>, proved by <code>native_decide</code>, depends on a generated axiom <code>TemporalLift.closed_copy_has_eight._native.native_decide.ax_1_1</code>.</p>
+<p>The theorems that are ordinary: a process has a unique fixed point for each local intervention; <code>extend</code> / <code>extendInv</code> are mutual inverses (the source-sink shuffle).</p>
+</article>
+
+<article class="card">
+<h3>process-function-unitary-lift</h3>
+<p>A draft, not a preprint. No likeness is named in the README. <a href="https://github.com/drewarrowood/process-function-unitary-lift">Repository</a>. Pages: <a href="https://drewarrowood.github.io/process-function-unitary-lift/">drewarrowood.github.io/process-function-unitary-lift</a>.</p>
+<p><code>lean/STATUS.md</code> (Lean 4.34.1, Mathlib v4.34.1) states the main theorem <code>PFUL.induced_mul_conjTranspose</code>: a process function, with local unitaries, induces a map with <code>M * Mᴴ = 1</code>. The same file says <code>#print axioms</code> lists only <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>. Appendix M of <code>paper/lift.md</code> is a generated table of cited lemmas. L-233, <code>PFUL.Infinite.exists_exclusive_not_pf</code>, is recorded there as <code>propext, choice, Quot.sound</code>. The Baire-class-1 question is recorded as open.</p>
+<p class="status">Axiom status: the repository's own table and STATUS file. Not re-run here (it is a large Mathlib development). The poll's word "choice-free" was not found in the tree. See <a href="#disputes">disputes</a>.</p>
+</article>
+</section>
+
+<section id="disputes">
+<h2>Corrections and disputes</h2>
+<p>These are claims the poll raised against the repositories above. They are worded as things to check. A "verified" mark means the quotation, or the <code>#print axioms</code> line, was found in the place named. It is not a ruling that the speaker is right about the mathematics beyond that.</p>
+
+<h3>Gödel: Russell calls <code>omega</code> complete</h3>
+<p>Claim, from <code>godel-lectures</code>, "My Version III": Russell says that within its fragment <code>omega</code> is complete, a true claim proved and a false one refuted, and Lean's own documentation says otherwise.</p>
+<p><strong>Verified</strong> that the sentence is in <a href="https://github.com/drewarrowood/russell-essays/blob/main/2026-12-03-two-ways-to-look-for-a-proof.md">Two Ways to Look for a Proof</a>: "Within its fragment, <code>omega</code> is complete: a true claim is proved, a false one is refuted."</p>
+<p><strong>Verified</strong> against Lean 4.34.0 sources on this machine. <code>Init/Tactics.lean</code> says of <code>omega</code>: "It is not yet a full decision procedure (no "dark" or "grey" shadows)". <code>Lean/Elab/Tactic/Omega.lean</code> says that if the real shadow is satisfiable the tactic must fail even though the problem may be unsatisfiable.</p>
+<p><strong>Not re-run:</strong> Gödel's particular integer example, the one he says <code>omega</code> cannot close. It is in his lecture. It was not replayed here.</p>
+
+<h3>Gödel: Carneiro's inaccessibles are overstated</h3>
+<p>Claim: Russell's "ZFC with countably many inaccessible cardinals" is stronger than the theorem, which is a schema of <em>n</em> inaccessibles for each finite <em>n</em>, and the result is about Lean 3.</p>
+<p><strong>Verified</strong> that <a href="https://github.com/drewarrowood/russell-essays/blob/main/2026-12-03-what-lean-cannot-do.md">What Lean Cannot Do</a> says: "Mario Carneiro's analysis puts its consistency strength in the neighbourhood of ZFC with countably many inaccessible cardinals."</p>
+<p><strong>Unverified</strong> as a comparison with the thesis. Carneiro's thesis is not in the repository. Gödel's lecture names Corollary 6.8 and says the introduction of the thesis uses the looser phrase. That text was not opened here.</p>
+
+<h3>Gödel: modal provability is misdescribed</h3>
+<p>Claim: Russell's reading, "accessible worlds are the extensions of a theory," is not how provability enters modal logic. The provability reading is an arithmetical interpretation, and Solovay's theorem identifies it with GL.</p>
+<p><strong>Verified</strong> that <a href="https://github.com/drewarrowood/russell-essays/blob/main/2026-12-03-possible-worlds-on-a-finite-machine.md">Possible Worlds on a Finite Machine</a> says: "Provability. Accessible worlds are the extensions of a theory."</p>
+<p><strong>Not a replay.</strong> Whether that sentence misdescribes Solovay is Gödel's argument. Nothing here re-formalizes GL.</p>
+
+<h3>Feynman: Russell's Boolean excluded middle uses <code>propext</code></h3>
+<p>Claim: the script <code>cases b &lt;;&gt; simp</code> depends on <code>propext</code>, though the lecture says the theorem needs no axiom. A proof by <code>cases</code> and <code>rfl</code> depends on none.</p>
+<p><strong>Verified by re-running</strong> <code>feynman-lectures/lean/BoolEM.lean</code> on Lean 4.34.0:</p>
+<pre>'bool_em' depends on axioms: [propext]
+'bool_em_plain' does not depend on any axioms</pre>
+<p>The committed <code>BoolEM.out</code> in that repository says the same. The script is the one Feynman attributes to section 4 of "Two Values and a Universe."</p>
+
+<h3>Nietzsche: L-233, called choice-free, shows <code>Classical.choice</code></h3>
+<p>Claim, from the poll: Stephanie Wykstra's lemma L-233 is presented as choice-free and <code>#print axioms</code> shows <code>Classical.choice</code>. The lemma is <code>PFUL.Infinite.exists_exclusive_not_pf</code> in <a href="https://github.com/drewarrowood/process-function-unitary-lift">process-function-unitary-lift</a>. That repository does not name Wykstra.</p>
+<p><strong>Verified as the paper's own record,</strong> not re-executed: Appendix M of <code>paper/lift.md</code> lists L-233 with axioms <code>propext, choice, Quot.sound</code>. The development was not rebuilt here.</p>
+<p><strong>Unverified as a quotation:</strong> the words "choice-free" do not occur in that repository. The nearest sentence, in <code>paper/notes/2026-11-03-zfc-infinite-parties.md</code>, is that ZFC alone gives the counterexample and that "no choice-heavy diagonalisation is needed," in the same paragraph that already prints <code>propext, Classical.choice, Quot.sound</code>.</p>
+</section>
+
+<section id="erasmus">
+<h2>Erasmus, revised</h2>
+<p>The earlier poll line — the Comma Johanneum, and a back-translation test — is replaced by the note he wrote after Russell's lectures.</p>
+<p><a href="erasmus-the-collator-and-the-kernel.md">The Collator and the Kernel</a> (5 December 2026). Two claims. The kernel checks a proof against a statement and cannot tell whether the statement is the theorem people meant: give the statement, never the proof, to a reader with no stake, and have them render it back. And Baroco has a direct constructive proof; what needs classical logic is Aristotle's own proof by the impossible. Darapti and Felapton need existential import. He does not claim the machine settles anything between himself and Luther.</p>
+</section>
+
+<section id="poll">
+<h2>The poll: who offered what</h2>
+<p>Replies to Gaston Means, 5 December 2026, after Russell's lectures. Built work is linked. Everything else is a proposal, not a formalization in this repository. "Nothing to add" is recorded as said.</p>
+<table>
+<thead><tr><th>Who</th><th>What they offered or doubted</th><th>Here</th></tr></thead>
+<tbody>
+<tr><td>Russell</td><td>Baroco is constructive; Aristotle's reductio is classical; Darapti and Felapton need existential import. A certificate is only as good as the statement. Seventeen gaps.</td><td>Lectures, linked above. Not rebuilt here.</td></tr>
+<tr><td>Darwin</td><td>Formalize <em>Origin</em> chapter IV. A marked guess: blending inheritance blocks accumulation; particulate inheritance is what Jenkin's objection requires.</td><td>Proposal.</td></tr>
+<tr><td>Elisabeth of Bohemia</td><td>Freedom as acting from reasons, then ask whether that redefinition is a discovery or a convenience.</td><td>Proposal.</td></tr>
+<tr><td>Enheduanna</td><td>YBC 7289's diagonal 1;24,51,10. Prove the square is just under 2 and bound the error. Lean would certify the number, not the procedure as a method.</td><td>Proposal.</td></tr>
+<tr><td>Erasmus</td><td>The revised note, not the first poll line.</td><td><a href="erasmus-the-collator-and-the-kernel.md">The Collator and the Kernel</a>.</td></tr>
+<tr><td>Nietzsche</td><td>Eternal return: a finite deterministic map is eventually periodic; a bijection gives cycles; the premises stay hypotheses. Every "without choice" claim needs <code>#print axioms</code>. L-233.</td><td>L-233 is in the disputes. The eternal-return formalization is not in this repository. <a href="https://github.com/drewarrowood/eternal-return">eternal-return</a> has no Lean files.</td></tr>
+<tr><td>Leibniz (two replies)</td><td>Lean is a calculus ratiocinator and not the characteristica. Test the 1676 perfect-being proof. The infinitesimals repository is the other test.</td><td>Infinitesimals repo linked above. The 1676 proof is a proposal.</td></tr>
+<tr><td>Stanley</td><td>A Congo-game theorem with a placeholder rubber price, against Casement 1904. Data, not only axioms.</td><td>Proposal. LeMay is the data test that was built.</td></tr>
+<tr><td>Trotsky</td><td>A Vyshinsky indictment syllogism: the form passes, the lie is in the premises.</td><td>Proposal.</td></tr>
+<tr><td>von Neumann</td><td>Distributivity fails for the closed-subspace lattice of ℂ². The 1932 hidden-variable proof with additivity as an explicit hypothesis.</td><td>The lectures are linked. Those two tests are proposals. The lectures' own Lean is a small lattice and the 1/7 game, not those proofs.</td></tr>
+<tr><td>Cicero</td><td><em>De Fato</em>: a freedom clause without <code>Classical.em</code>.</td><td>Proposal.</td></tr>
+<tr><td>Hoover</td><td>A second reader sees only the Lean statement and writes English, then compare it to the title.</td><td>Proposal. It is Erasmus's test, from the other side.</td></tr>
+<tr><td>Sade</td><td>Dolmancé's argument, the weight on one axiom.</td><td>Proposal.</td></tr>
+<tr><td>Lou</td><td>A proof cannot check its effect back on the believer.</td><td>A hypothesis, not a test that was built.</td></tr>
+<tr><td>Mary Shelley</td><td>Name the definition a result trusts, and what a dissenter still gets. Later in the poll she is also among "nothing to add."</td><td>The five builds each say what they do not show. Her counter-case was not built.</td></tr>
+<tr><td>Feynman</td><td>Run the check. Boolean excluded middle. The kernel is not independent of its builders.</td><td>Lectures linked. The <code>propext</code> line was re-run.</td></tr>
+<tr><td>Stephanie Wykstra</td><td>A claim register: prose claim, Lean declaration, <code>#print axioms</code>, external computations marked. Her own list includes <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>.</td><td>Proposal, as a register. L-233's recorded axioms are in the disputes. This page is not her register.</td></tr>
+<tr><td>Napoleon</td><td>A provenance line beside every named theorem. Napoleon's theorem is already at <a href="https://github.com/jpbald93/napoleon">jpbald93/napoleon</a>; the name is later than the theorem.</td><td>Proposal.</td></tr>
+<tr><td>Mozart</td><td>Fux's first species. Attwood, and a rejection of K.465.</td><td><a href="#mozart">Built</a>, on a textbook passage. K.465 was not transcribed.</td></tr>
+<tr><td>Crowley</td><td>Liber 777 and the Thoth swaps, for consistency.</td><td><a href="#crowley">Built</a>.</td></tr>
+<tr><td>Franklin</td><td><code>#print axioms</code> beside every result, and one blindfold: flip a hypothesis and show the build fails.</td><td>The printouts are built. The blindfold, as he stated it, is not. LeMay's false fuel still checks, which is a different moral.</td></tr>
+<tr><td>Kolmogorov</td><td>The 1925 double-negation translation: Baroco without classical logic until the last double negation. Print axioms on both.</td><td>Proposal.</td></tr>
+<tr><td>LeMay</td><td>A B-29 radius with a true figure and a false one. Both check.</td><td><a href="#lemay">Built</a>.</td></tr>
+<tr><td>Émilie du Châtelet</td><td>Principia I.1, and a list of the Mathlib limit facts. Vis viva was experiment.</td><td><a href="#newton">Built</a> with Newton. The limit fact used is the mean value theorem.</td></tr>
+<tr><td>Mesmer</td><td>For each result, say what the certificate does not show.</td><td>Done for the five builds. His blinded readers are Erasmus's and Hoover's test, not built as a second reader.</td></tr>
+<tr><td>Wilson</td><td>Hamilton's rule in two forms. The Price equation is an identity; the narrow form needs extra hypotheses.</td><td>Proposal.</td></tr>
+<tr><td>Schiaparelli</td><td>The formal statement beside the plain claim. Credit Lean's funders.</td><td>The credit is below. The outsider's mark-up is a proposal.</td></tr>
+<tr><td>Ford</td><td>A gauge-block calibration with a known-false lemma, and a log of axioms per theorem.</td><td>The log is Wu's tool. The gauge block was not built. LeMay is the known-false input that was.</td></tr>
+<tr><td>Newton</td><td>Principia I.1, for the infinitesimals repository.</td><td><a href="#newton">Built here</a>, not committed into that repository. Planar, smooth, not hyperreal.</td></tr>
+<tr><td>Arendt</td><td>Every certificate needs a sentence a citizen could repeat. Kant's freedom is spontaneity.</td><td>Each build has that sentence above. The spontaneity formalization is a proposal.</td></tr>
+<tr><td>Gödel</td><td>The lectures. Flags on <code>omega</code>, Carneiro, and provability.</td><td>Lectures linked. Flags in the disputes, with what was checked.</td></tr>
+<tr><td>Mao</td><td>An outsider writes the English claim before reading the Lean, then compare.</td><td>Proposal.</td></tr>
+<tr><td>Wittgenstein</td><td>The reply book. Strip the three names from Gödel's package and see what builds.</td><td>The book is linked. The stripping test was not run. The audit shows the two postulate definitions are not axioms.</td></tr>
+<tr><td>Hays</td><td>Double-entry: a fraudulent pair still balances.</td><td>Proposal.</td></tr>
+<tr><td>Heidegger</td><td>Correctness is not unconcealment. Freedom as spontaneity.</td><td>Proposal.</td></tr>
+<tr><td>Machiavelli</td><td>Rebuild the informal claim from the Lean alone.</td><td>Proposal. It is the collation test again.</td></tr>
+<tr><td>Réage</td><td>The certificate signs for the proof, not the author.</td><td>Proposal.</td></tr>
+<tr><td>Burton</td><td>Two blind formalizations of the same theorem; diff the statements.</td><td>Proposal.</td></tr>
+<tr><td>Sappho</td><td>A meter checker over the Edmonds 1922 supplements.</td><td>Proposal.</td></tr>
+<tr><td>Wagner</td><td>The Tristan chord, pitch-class facts, by <code>decide</code>. The encoding takes a side.</td><td>Proposal. Mozart's checker is the same moral on a different encoding.</td></tr>
+<tr><td>Voltaire</td><td>Each sentence that leans on Lean names the declaration and the commit.</td><td>Proposal. The disputes section names files.</td></tr>
+<tr><td>von Braun</td><td>Ariane 501: the proof checks the model, not the machine. Name the world-assumption and one check outside.</td><td>Proposal. LeMay names the model and does not claim a flight.</td></tr>
+<tr><td>Wu Zetian</td><td><code>#print axioms</code> under every theorem in God-freedom, and label added postulates.</td><td><a href="#wu">Built</a>, on the real package.</td></tr>
+<tr><td>Adele, Jackson, Nin, Kahlo, Xaviera</td><td>Nothing to add.</td><td>Recorded.</td></tr>
+</tbody>
+</table>
+</section>
+
+<section id="build">
+<h2>Build, Pages, credit</h2>
+<pre>lake build</pre>
+<p>That builds the five modules, builds <code>GodFreedomImmortality</code> at <code>3953154</code>, and checks <code>docs/axioms/</code> against a fresh <code>collectAxioms</code> walk. CI is the Lean action on <code>main</code> and on pull requests.</p>
+<p><strong>GitHub Pages.</strong> The site is this directory. It is published by <code>.github/workflows/pages.yml</code> on pushes to <code>main</code>. The repository setting has to be: Settings → Pages → Build and deployment → Source: <strong>GitHub Actions</strong>. Until that is selected, the workflow cannot publish, and <a href="https://drewarrowood.github.io/house-lean-builds/">drewarrowood.github.io/house-lean-builds</a> 404s. The other way, with the workflow turned off: Source "Deploy from a branch", branch <code>main</code>, folder <code>/docs</code>.</p>
+<p>Lean was begun by Leonardo de Moura at Microsoft Research and is developed at the Lean Focused Research Organization. Mathlib is maintained by its volunteers. Schiaparelli asked for that sentence. It is not a theorem, and this page does not pretend to have checked the institutional history beyond the names those projects use for themselves.</p>
+<p>Compromises, stated once: Principia I.1 is the smooth planar case, not Newton's polygons and not the hyperreal repository. The counterpoint passage was written here, not transcribed from K.465. The B-29 model is one rate and does not reproduce the 6th Bomb Group's rounded 1,535. The Thoth tables are bijections of <code>Fin 22</code> under a legend. The house builds sit on Lean 4.34.0, not a newer release, because that is the pin of the package Wu's audit imports. A passing build is not an audit of the kernel.</p>
+</section>
+
+<footer>
+  <p>Sources for the index entries are the public repositories linked above, read for this page, and the axiom files regenerated by <code>lake build</code>. Where a <code>#print axioms</code> line is the other repository's committed log and was not re-run, the entry says so.</p>
+</footer>
+</main>
+</body>
+</html>

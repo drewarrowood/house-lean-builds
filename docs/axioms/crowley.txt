@@ -1,0 +1,47 @@
+# Axiom audit: HouseLeanBuilds.Crowley
+# Lean.collectAxioms, the function `#print axioms` calls.
+# Columns after each printout: propext | Classical.choice | Quot.sound | other.
+
+## Axioms declared in this namespace
+(none)
+
+## Declarations whose docstring contains "postulate"
+(none)
+
+## Theorems
+
+| theorem | propext | Classical.choice | Quot.sound | other |
+| --- | --- | --- | --- | --- |
+'HouseLeanBuilds.Crowley.bijective_of_codes' depends on axioms: [propext, Quot.sound]
+| `HouseLeanBuilds.Crowley.bijective_of_codes` | yes | no | yes | none |
+
+'HouseLeanBuilds.Crowley.collapsed_not_injective' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.collapsed_not_injective` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.injective_of_codesInj' depends on axioms: [propext, Quot.sound]
+| `HouseLeanBuilds.Crowley.injective_of_codesInj` | yes | no | yes | none |
+
+'HouseLeanBuilds.Crowley.liber777_bijective' does not depend on any axioms
+| `HouseLeanBuilds.Crowley.liber777_bijective` | no | no | no | none |
+
+'HouseLeanBuilds.Crowley.surjective_of_codesSurj' depends on axioms: [propext, Quot.sound]
+| `HouseLeanBuilds.Crowley.surjective_of_codesSurj` | yes | no | yes | none |
+
+'HouseLeanBuilds.Crowley.thothLetterToNumber_bijective' depends on axioms: [propext, Quot.sound]
+| `HouseLeanBuilds.Crowley.thothLetterToNumber_bijective` | yes | no | yes | none |
+
+'HouseLeanBuilds.Crowley.thothLetter_bijective' depends on axioms: [propext, Quot.sound]
+| `HouseLeanBuilds.Crowley.thothLetter_bijective` | yes | no | yes | none |
+
+'HouseLeanBuilds.Crowley.thothLetter_codes' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.thothLetter_codes` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.thothNumber_bijective' depends on axioms: [propext, Quot.sound]
+| `HouseLeanBuilds.Crowley.thothNumber_bijective` | yes | no | yes | none |
+
+'HouseLeanBuilds.Crowley.thoth_letter_swap_only' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.thoth_letter_swap_only` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.thoth_number_swap_only' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.thoth_number_swap_only` | yes | no | no | none |
+

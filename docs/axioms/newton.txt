@@ -1,0 +1,44 @@
+# Axiom audit: HouseLeanBuilds.Newton
+# Lean.collectAxioms, the function `#print axioms` calls.
+# Columns after each printout: propext | Classical.choice | Quot.sound | other.
+
+## Axioms declared in this namespace
+(none)
+
+## Declarations whose docstring contains "postulate"
+(none)
+
+## Theorems
+
+| theorem | propext | Classical.choice | Quot.sound | other |
+| --- | --- | --- | --- | --- |
+'HouseLeanBuilds.Newton.angMom_eq_of_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.Newton.angMom_eq_of_central` | yes | yes | yes | none |
+
+'HouseLeanBuilds.Newton.arealVelocity_eq_of_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.Newton.arealVelocity_eq_of_central` | yes | yes | yes | none |
+
+'HouseLeanBuilds.Newton.central_of_cross' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.Newton.central_of_cross` | yes | yes | yes | none |
+
+'HouseLeanBuilds.Newton.deriv_angMom' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.Newton.deriv_angMom` | yes | yes | yes | none |
+
+'HouseLeanBuilds.Newton.deriv_angMom_of_central' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.Newton.deriv_angMom_of_central` | yes | yes | yes | none |
+
+'HouseLeanBuilds.Newton.hasDerivAt_angMom' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.Newton.hasDerivAt_angMom` | yes | yes | yes | none |
+
+'HouseLeanBuilds.Newton.TwiceDiffAt.dvx' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.Newton.TwiceDiffAt.dvx` | yes | yes | yes | none |
+
+'HouseLeanBuilds.Newton.TwiceDiffAt.dvy' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.Newton.TwiceDiffAt.dvy` | yes | yes | yes | none |
+
+'HouseLeanBuilds.Newton.TwiceDiffAt.dx' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.Newton.TwiceDiffAt.dx` | yes | yes | yes | none |
+
+'HouseLeanBuilds.Newton.TwiceDiffAt.dy' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.Newton.TwiceDiffAt.dy` | yes | yes | yes | none |
+
