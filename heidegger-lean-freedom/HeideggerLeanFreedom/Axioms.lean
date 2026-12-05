@@ -1,0 +1,18 @@
+import HeideggerLeanFreedom.Spontaneity
+
+/-
+`#print axioms` on the main theorems. `AXIOMS.md` is produced by
+`sh scripts/print-axioms.sh`.
+-/
+
+#print axioms HeideggerLeanFreedom.no_contingent_proposition_of_collapse
+#print axioms HeideggerLeanFreedom.no_free_as_contingency_of_collapse
+#print axioms HeideggerLeanFreedom.no_contingent_proposition_of_scott
+#print axioms HeideggerLeanFreedom.no_free_as_contingency_of_scott
+#print axioms HeideggerLeanFreedom.scott_universal_frame_is_s5_and_collapses
+#print axioms HeideggerLeanFreedom.s5_frame_alone_does_not_rule_out_contingency
+#print axioms HeideggerLeanFreedom.first_term_of_a_series
+#print axioms HeideggerLeanFreedom.spontaneity_does_not_imply_contingency
+#print axioms HeideggerLeanFreedom.collapse_does_not_imply_spontaneity_absent
+#print axioms HeideggerLeanFreedom.collapse_can_hold_with_no_first_term
+#print axioms HeideggerLeanFreedom.scott_collapse_admits_a_first_term
