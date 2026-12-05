@@ -41,7 +41,8 @@ In that indexing, Liber 777 sends each letter to the trump of the same
 index: He → Emperor, Tzaddi → Star, Teth → Strength, Lamed → Justice.
 The Thoth letter swap exchanges the images of 4 and 17 (He ↔ Tzaddi, so
 Tzaddi → Emperor IV and He → Star XVII). The Thoth number swap exchanges
-8 and 11 (Strength VIII ↔ Adjustment XI).
+8 and 11: Strength (Lust) goes from VIII to XI and Justice (Adjustment) from XI
+to VIII.
 -/
 
 namespace HouseLeanBuilds.Crowley

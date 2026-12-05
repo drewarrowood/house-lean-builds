@@ -98,6 +98,13 @@
 <p><code>thothLetter_bijective</code> depends on <code>propext</code> and <code>Quot.sound</code>, because the bridge from the Boolean scan to <code>Function.Bijective</code> does. <code>Classical.choice</code> does not appear. <code>liber777_bijective</code> depends on none.</p>
 </article>
 
+<article class="card" id="crowley-double-loop">
+<h3>1b. Crowley — the Thoth double loop (extension of 1)</h3>
+<p>Source: <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/HouseLeanBuilds/Crowley/DoubleLoop.lean">HouseLeanBuilds/Crowley/DoubleLoop.lean</a>. Axioms: <a href="axioms/crowley.txt">crowley.txt</a>. The claim, from <em>The Book of Thoth</em> (1944), Part One: with the He/Tzaddi exchange, "Leo and Libra are ... shown as revolved about Virgo, the sixth sign of the Zodiac, which balances the revolution of Aries and Aquarius about Pisces, the twelfth sign." The words "double loop" were not found in the text; the nearest is "a loop were formed at one end of the ellipse to correspond exactly with the existing loop at the other end." The "accompanying diagram" was not located. Locators and the excerpt are in the file's docstring.</p>
+<p class="shows"><strong>Shows.</strong> On twelve slots, Aries to Pisces, the Golden Dawn trump numbers 4,5,6,7,8,9,11,13,14,15,17,18 are strictly increasing. The Marseille table (Leo 11, Libra 8) is that table plus exactly one transposition. The Thoth table in letter order, 17,5,6,7,11,9,8,13,14,15,4,18, is it plus exactly two (slots 4,6 and 0,10), and no single transposition reaches it. On the cycle Z/12 each pair is at distance 2, centred on Virgo (5) and Pisces (11), and those centres are at distance 6. A control with the second swap off-centre (Aries/Gemini) is also two transpositions from sorted, and the same check rejects it, as it rejects a too-wide pair, the He/Tzaddi swap alone, GD, and Marseille. Read by sign, the Thoth table is the Marseille table: the second swap appears only when read by letter. All of it agrees with the tables in <code>Thoth.lean</code>. Every theorem uses <code>propext</code> at most.</p>
+<p class="hides"><strong>Does not show.</strong> That the legend (which number is which card, sign, or letter) is true, that the attribution is Crowley's or the Golden Dawn's, or that Crowley's reading of the symmetry is true. Lean checks the arithmetic of the tables. Other pairs of swaps with opposite centres would pass the same check.</p>
+</article>
+
 <article class="card" id="lemay">
 <h3>2. LeMay — one radius, two fuel figures</h3>
 <p>Source: <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/HouseLeanBuilds/LeMay/CombatRadius.lean">HouseLeanBuilds/LeMay/CombatRadius.lean</a>. Axioms: <a href="axioms/lemay.txt">lemay.txt</a>.</p>
@@ -145,7 +152,7 @@ GodFreedomImmortality.ImmortalityPostulate</pre>
 <h2>Axiom records</h2>
 <p>These files are the <code>#print axioms</code> text, plus a mark for the three standard axioms and a column for anything else. They are checked on every build.</p>
 <ul>
-  <li><a href="axioms/crowley.txt">Crowley</a> — bijections. Choice does not appear. The identity uses nothing.</li>
+  <li><a href="axioms/crowley.txt">Crowley</a> — bijections. Choice does not appear. The identity uses nothing.; the double-loop theorems use <code>propext</code> at most, and some use nothing.</li>
   <li><a href="axioms/lemay.txt">LeMay</a> — <code>Nat</code> identities use nothing; <code>norm_num</code> on <code>ℚ</code> uses all three.</li>
   <li><a href="axioms/mozart.txt">Mozart</a> — <code>propext</code> only.</li>
   <li><a href="axioms/newton.txt">Newton</a> — all three, on the calculus and on the structure projections.</li>
