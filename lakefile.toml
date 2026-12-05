@@ -1,0 +1,20 @@
+name = "HouseLeanBuilds"
+version = "0.1.0"
+defaultTargets = ["HouseLeanBuilds"]
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "v4.34.0"
+
+[[require]]
+name = "GodFreedomImmortality"
+git = "https://github.com/drewarrowood/god-freedom-immortality"
+rev = "3953154d21ad52dd8b90022bf08a25aa78e32487"
+
+[[lean_lib]]
+name = "HouseLeanBuilds"

@@ -1,0 +1,41 @@
+# Axiom audit: HouseLeanBuilds.Mozart
+# Lean.collectAxioms, the function `#print axioms` calls.
+# Columns after each printout: propext | Classical.choice | Quot.sound | other.
+
+## Axioms declared in this namespace
+(none)
+
+## Declarations whose docstring contains "postulate"
+(none)
+
+## Theorems
+
+| theorem | propext | Classical.choice | Quot.sound | other |
+| --- | --- | --- | --- | --- |
+'HouseLeanBuilds.Mozart.dissonance_rejected' depends on axioms: [propext]
+| `HouseLeanBuilds.Mozart.dissonance_rejected` | yes | no | no | none |
+
+'HouseLeanBuilds.Mozart.parallel_fifths_rejected' depends on axioms: [propext]
+| `HouseLeanBuilds.Mozart.parallel_fifths_rejected` | yes | no | no | none |
+
+'HouseLeanBuilds.Mozart.parallel_octaves_rejected' depends on axioms: [propext]
+| `HouseLeanBuilds.Mozart.parallel_octaves_rejected` | yes | no | no | none |
+
+'HouseLeanBuilds.Mozart.textbook_begins' depends on axioms: [propext]
+| `HouseLeanBuilds.Mozart.textbook_begins` | yes | no | no | none |
+
+'HouseLeanBuilds.Mozart.textbook_consonant' depends on axioms: [propext]
+| `HouseLeanBuilds.Mozart.textbook_consonant` | yes | no | no | none |
+
+'HouseLeanBuilds.Mozart.textbook_ends' depends on axioms: [propext]
+| `HouseLeanBuilds.Mozart.textbook_ends` | yes | no | no | none |
+
+'HouseLeanBuilds.Mozart.textbook_first_species' depends on axioms: [propext]
+| `HouseLeanBuilds.Mozart.textbook_first_species` | yes | no | no | none |
+
+'HouseLeanBuilds.Mozart.textbook_no_parallel_fifths' depends on axioms: [propext]
+| `HouseLeanBuilds.Mozart.textbook_no_parallel_fifths` | yes | no | no | none |
+
+'HouseLeanBuilds.Mozart.textbook_no_parallel_octaves' depends on axioms: [propext]
+| `HouseLeanBuilds.Mozart.textbook_no_parallel_octaves` | yes | no | no | none |
+

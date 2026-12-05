@@ -1,0 +1,32 @@
+# Axiom audit: HouseLeanBuilds.LeMay
+# Lean.collectAxioms, the function `#print axioms` calls.
+# Columns after each printout: propext | Classical.choice | Quot.sound | other.
+
+## Axioms declared in this namespace
+(none)
+
+## Declarations whose docstring contains "postulate"
+(none)
+
+## Theorems
+
+| theorem | propext | Classical.choice | Quot.sound | other |
+| --- | --- | --- | --- | --- |
+'HouseLeanBuilds.LeMay.cited_nat' does not depend on any axioms
+| `HouseLeanBuilds.LeMay.cited_nat` | no | no | no | none |
+
+'HouseLeanBuilds.LeMay.cited_ne_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.cited_ne_false` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.cited_ne_rounded_headline' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.cited_ne_rounded_headline` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.cited_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.cited_radius` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.false_nat' does not depend on any axioms
+| `HouseLeanBuilds.LeMay.false_nat` | no | no | no | none |
+
+'HouseLeanBuilds.LeMay.false_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.false_radius` | yes | yes | yes | none |
+

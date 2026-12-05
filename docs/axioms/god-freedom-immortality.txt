@@ -1,0 +1,336 @@
+# Axiom audit: GodFreedomImmortality
+# Lean.collectAxioms, the function `#print axioms` calls.
+# Columns after each printout: propext | Classical.choice | Quot.sound | other.
+
+## Axioms declared in this namespace
+(none)
+
+## Declarations whose docstring contains "postulate"
+- `GodFreedomImmortality.ImmortalityPostulate` (definition whose docstring says postulate; not a kernel axiom)
+- `GodFreedomImmortality.KantPracticalFreedom` (definition whose docstring says postulate; not a kernel axiom)
+
+## Theorems
+
+| theorem | propext | Classical.choice | Quot.sound | other |
+| --- | --- | --- | --- | --- |
+'GodFreedomImmortality.A5R_of_A5_of_Universal' depends on axioms: [propext, Quot.sound]
+| `GodFreedomImmortality.A5R_of_A5_of_Universal` | yes | no | yes | none |
+
+'GodFreedomImmortality.A5_of_A5R_of_Universal' depends on axioms: [propext, Quot.sound]
+| `GodFreedomImmortality.A5_of_A5R_of_Universal` | yes | no | yes | none |
+
+'GodFreedomImmortality.C_possibly_God' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.C_possibly_God` | yes | yes | yes | none |
+
+'GodFreedomImmortality.ContingentAct_impossible_of_collapseAt' does not depend on any axioms
+| `GodFreedomImmortality.ContingentAct_impossible_of_collapseAt` | no | no | no | none |
+
+'GodFreedomImmortality.ContingentAct_impossible_of_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.ContingentAct_impossible_of_universal` | yes | yes | yes | none |
+
+'GodFreedomImmortality.ContingentAct_impossible_under_Universal_Scott' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.ContingentAct_impossible_under_Universal_Scott` | yes | yes | yes | none |
+
+'GodFreedomImmortality.ContingentR_impossible_of_Scott_encoding' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.ContingentR_impossible_of_Scott_encoding` | yes | yes | yes | none |
+
+'GodFreedomImmortality.ContingentR_impossible_of_collapseAt' does not depend on any axioms
+| `GodFreedomImmortality.ContingentR_impossible_of_collapseAt` | no | no | no | none |
+
+'GodFreedomImmortality.ContingentR_impossible_of_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.ContingentR_impossible_of_universal` | yes | yes | yes | none |
+
+'GodFreedomImmortality.ContingentR_impossible_under_Universal_Scott' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.ContingentR_impossible_under_Universal_Scott` | yes | yes | yes | none |
+
+'GodFreedomImmortality.ContingentR_incompatible_with_Universal_Scott' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.ContingentR_incompatible_with_Universal_Scott` | yes | yes | yes | none |
+
+'GodFreedomImmortality.Contingent_impossible_of_ModalCollapse' does not depend on any axioms
+| `GodFreedomImmortality.Contingent_impossible_of_ModalCollapse` | no | no | no | none |
+
+'GodFreedomImmortality.Contingent_impossible_of_Scott' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.Contingent_impossible_of_Scott` | yes | yes | yes | none |
+
+'GodFreedomImmortality.Essence_iff_EssenceR_of_Universal' does not depend on any axioms
+| `GodFreedomImmortality.Essence_iff_EssenceR_of_Universal` | no | no | no | none |
+
+'GodFreedomImmortality.ImmortalityPostulate_shape_satisfiable' does not depend on any axioms
+| `GodFreedomImmortality.ImmortalityPostulate_shape_satisfiable` | no | no | no | none |
+
+'GodFreedomImmortality.KantPracticalFreedom_shape_satisfiable' does not depend on any axioms
+| `GodFreedomImmortality.KantPracticalFreedom_shape_satisfiable` | no | no | no | none |
+
+'GodFreedomImmortality.ModalCollapseAt_of_God' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.ModalCollapseAt_of_God` | yes | yes | yes | none |
+
+'GodFreedomImmortality.ModalCollapseR_of_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.ModalCollapseR_of_universal` | yes | yes | yes | none |
+
+'GodFreedomImmortality.ModalCollapse_of_Scott' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.ModalCollapse_of_Scott` | yes | yes | yes | none |
+
+'GodFreedomImmortality.NER_eq_NE_of_Universal' depends on axioms: [propext, Quot.sound]
+| `GodFreedomImmortality.NER_eq_NE_of_Universal` | yes | no | yes | none |
+
+'GodFreedomImmortality.S5_Scott_does_not_rule_out_ContingentR' depends on axioms: [propext]
+| `GodFreedomImmortality.S5_Scott_does_not_rule_out_ContingentR` | yes | no | no | none |
+
+'GodFreedomImmortality.S5_does_not_yield_global_T3' does not depend on any axioms
+| `GodFreedomImmortality.S5_does_not_yield_global_T3` | no | no | no | none |
+
+'GodFreedomImmortality.T1_positive_possibly_exemplified' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.T1_positive_possibly_exemplified` | yes | yes | yes | none |
+
+'GodFreedomImmortality.T2R_godlike_essence' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.T2R_godlike_essence` | yes | yes | yes | none |
+
+'GodFreedomImmortality.T2_godlike_essence' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.T2_godlike_essence` | yes | yes | yes | none |
+
+'GodFreedomImmortality.T3R_necessarily_God_of_universal' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.T3R_necessarily_God_of_universal` | yes | yes | yes | none |
+
+'GodFreedomImmortality.T3_necessarily_God' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.T3_necessarily_God` | yes | yes | yes | none |
+
+'GodFreedomImmortality.exists_God_at_every_world' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.exists_God_at_every_world` | yes | yes | yes | none |
+
+'GodFreedomImmortality.exists_God_implies_necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.exists_God_implies_necessary` | yes | yes | yes | none |
+
+'GodFreedomImmortality.exists_God_implies_necessaryR' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.exists_God_implies_necessaryR` | yes | yes | yes | none |
+
+'GodFreedomImmortality.godlike_has_NE' does not depend on any axioms
+| `GodFreedomImmortality.godlike_has_NE` | no | no | no | none |
+
+'GodFreedomImmortality.godlike_has_NER' does not depend on any axioms
+| `GodFreedomImmortality.godlike_has_NER` | no | no | no | none |
+
+'GodFreedomImmortality.godlike_has_only_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.godlike_has_only_positive` | yes | yes | yes | none |
+
+'GodFreedomImmortality.idRel_euclidean' does not depend on any axioms
+| `GodFreedomImmortality.idRel_euclidean` | no | no | no | none |
+
+'GodFreedomImmortality.idRel_reflexive' does not depend on any axioms
+| `GodFreedomImmortality.idRel_reflexive` | no | no | no | none |
+
+'GodFreedomImmortality.idRel_s5' does not depend on any axioms
+| `GodFreedomImmortality.idRel_s5` | no | no | no | none |
+
+'GodFreedomImmortality.idRel_symmetric' does not depend on any axioms
+| `GodFreedomImmortality.idRel_symmetric` | no | no | no | none |
+
+'GodFreedomImmortality.local_T3_of_Brouwerian' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.local_T3_of_Brouwerian` | yes | yes | yes | none |
+
+'GodFreedomImmortality.local_T3_of_Symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.local_T3_of_Symmetric` | yes | yes | yes | none |
+
+'GodFreedomImmortality.local_collapse_of_God' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.local_collapse_of_God` | yes | yes | yes | none |
+
+'GodFreedomImmortality.necEntails_false_of_nowhere' does not depend on any axioms
+| `GodFreedomImmortality.necEntails_false_of_nowhere` | no | no | no | none |
+
+'GodFreedomImmortality.necEntails_true' does not depend on any axioms
+| `GodFreedomImmortality.necEntails_true` | no | no | no | none |
+
+'GodFreedomImmortality.positive_propTrue' does not depend on any axioms
+| `GodFreedomImmortality.positive_propTrue` | no | no | no | none |
+
+'GodFreedomImmortality.practical_triad_toy' does not depend on any axioms
+| `GodFreedomImmortality.practical_triad_toy` | no | no | no | none |
+
+'GodFreedomImmortality.practical_triad_toy_excludes_ContingentR' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.practical_triad_toy_excludes_ContingentR` | yes | yes | yes | none |
+
+'GodFreedomImmortality.propNeg_true' depends on axioms: [propext, Quot.sound]
+| `GodFreedomImmortality.propNeg_true` | yes | no | yes | none |
+
+'GodFreedomImmortality.scott_T3_without_Survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.scott_T3_without_Survives` | yes | yes | yes | none |
+
+'GodFreedomImmortality.universalRel_is_universal' does not depend on any axioms
+| `GodFreedomImmortality.universalRel_is_universal` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.God_iff' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.God_iff` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.NER_at_c' depends on axioms: [propext]
+| `GodFreedomImmortality.ContingencyCountermodel.NER_at_c` | yes | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.Pos_A1' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.Pos_A1` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.Pos_A2' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.Pos_A2` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.Pos_A3' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.Pos_A3` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.Pos_A5R' depends on axioms: [propext]
+| `GodFreedomImmortality.ContingencyCountermodel.Pos_A5R` | yes | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.R_eucl' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.R_eucl` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.R_not_universal' depends on axioms: [propext]
+| `GodFreedomImmortality.ContingencyCountermodel.R_not_universal` | yes | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.R_refl' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.R_refl` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.R_s5' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.R_s5` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.R_symm' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.R_symm` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.collapse_at_c' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.ContingencyCountermodel.collapse_at_c` | yes | yes | yes | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.contingent_at_a' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.contingent_at_a` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.god_only_at_c' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.god_only_at_c` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.not_collapse_at_a' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.not_collapse_at_a` | no | no | no | none |
+
+'GodFreedomImmortality.FrameCountermodel.God_iff' does not depend on any axioms
+| `GodFreedomImmortality.FrameCountermodel.God_iff` | no | no | no | none |
+
+'GodFreedomImmortality.FrameCountermodel.NER_at_false' does not depend on any axioms
+| `GodFreedomImmortality.FrameCountermodel.NER_at_false` | no | no | no | none |
+
+'GodFreedomImmortality.FrameCountermodel.Pos_A1' does not depend on any axioms
+| `GodFreedomImmortality.FrameCountermodel.Pos_A1` | no | no | no | none |
+
+'GodFreedomImmortality.FrameCountermodel.Pos_A2' does not depend on any axioms
+| `GodFreedomImmortality.FrameCountermodel.Pos_A2` | no | no | no | none |
+
+'GodFreedomImmortality.FrameCountermodel.Pos_A3' does not depend on any axioms
+| `GodFreedomImmortality.FrameCountermodel.Pos_A3` | no | no | no | none |
+
+'GodFreedomImmortality.FrameCountermodel.Pos_A5R' does not depend on any axioms
+| `GodFreedomImmortality.FrameCountermodel.Pos_A5R` | no | no | no | none |
+
+'GodFreedomImmortality.FrameCountermodel.god_at_false' does not depend on any axioms
+| `GodFreedomImmortality.FrameCountermodel.god_at_false` | no | no | no | none |
+
+'GodFreedomImmortality.FrameCountermodel.is_s5' does not depend on any axioms
+| `GodFreedomImmortality.FrameCountermodel.is_s5` | no | no | no | none |
+
+'GodFreedomImmortality.FrameCountermodel.not_god_at_true' does not depend on any axioms
+| `GodFreedomImmortality.FrameCountermodel.not_god_at_true` | no | no | no | none |
+
+'GodFreedomImmortality.FrameCountermodel.not_universal' does not depend on any axioms
+| `GodFreedomImmortality.FrameCountermodel.not_universal` | no | no | no | none |
+
+'GodFreedomImmortality.LikenessCountermodel.hA1' does not depend on any axioms
+| `GodFreedomImmortality.LikenessCountermodel.hA1` | no | no | no | none |
+
+'GodFreedomImmortality.LikenessCountermodel.hA2' does not depend on any axioms
+| `GodFreedomImmortality.LikenessCountermodel.hA2` | no | no | no | none |
+
+'GodFreedomImmortality.LikenessCountermodel.hA3' does not depend on any axioms
+| `GodFreedomImmortality.LikenessCountermodel.hA3` | no | no | no | none |
+
+'GodFreedomImmortality.LikenessCountermodel.hA5' does not depend on any axioms
+| `GodFreedomImmortality.LikenessCountermodel.hA5` | no | no | no | none |
+
+'GodFreedomImmortality.LikenessCountermodel.necessity_of_God' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.LikenessCountermodel.necessity_of_God` | yes | yes | yes | none |
+
+'GodFreedomImmortality.LikenessCountermodel.person_does_not_survive' does not depend on any axioms
+| `GodFreedomImmortality.LikenessCountermodel.person_does_not_survive` | no | no | no | none |
+
+'GodFreedomImmortality.LikenessCountermodel.person_is_present' does not depend on any axioms
+| `GodFreedomImmortality.LikenessCountermodel.person_is_present` | no | no | no | none |
+
+'GodFreedomImmortality.PracticalTriad.excludes_ContingentAct' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.PracticalTriad.excludes_ContingentAct` | yes | yes | yes | none |
+
+'GodFreedomImmortality.PracticalTriad.excludes_ContingentR' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `GodFreedomImmortality.PracticalTriad.excludes_ContingentR` | yes | yes | yes | none |
+
+'GodFreedomImmortality.PracticalTriad.freedomPostulate' does not depend on any axioms
+| `GodFreedomImmortality.PracticalTriad.freedomPostulate` | no | no | no | none |
+
+'GodFreedomImmortality.PracticalTriad.immortalityPostulate' does not depend on any axioms
+| `GodFreedomImmortality.PracticalTriad.immortalityPostulate` | no | no | no | none |
+
+'GodFreedomImmortality.PracticalTriad.scottA1' does not depend on any axioms
+| `GodFreedomImmortality.PracticalTriad.scottA1` | no | no | no | none |
+
+'GodFreedomImmortality.PracticalTriad.scottA2' does not depend on any axioms
+| `GodFreedomImmortality.PracticalTriad.scottA2` | no | no | no | none |
+
+'GodFreedomImmortality.PracticalTriad.scottA3' does not depend on any axioms
+| `GodFreedomImmortality.PracticalTriad.scottA3` | no | no | no | none |
+
+'GodFreedomImmortality.PracticalTriad.scottA5R' does not depend on any axioms
+| `GodFreedomImmortality.PracticalTriad.scottA5R` | no | no | no | none |
+
+'GodFreedomImmortality.PracticalTriad.universalFrame' does not depend on any axioms
+| `GodFreedomImmortality.PracticalTriad.universalFrame` | no | no | no | none |
+
+'GodFreedomImmortality.S5Frame.symmetric' does not depend on any axioms
+| `GodFreedomImmortality.S5Frame.symmetric` | no | no | no | none |
+
+'GodFreedomImmortality.TriadToy.hA1' does not depend on any axioms
+| `GodFreedomImmortality.TriadToy.hA1` | no | no | no | none |
+
+'GodFreedomImmortality.TriadToy.hA2' does not depend on any axioms
+| `GodFreedomImmortality.TriadToy.hA2` | no | no | no | none |
+
+'GodFreedomImmortality.TriadToy.hA3' does not depend on any axioms
+| `GodFreedomImmortality.TriadToy.hA3` | no | no | no | none |
+
+'GodFreedomImmortality.TriadToy.hA5R' does not depend on any axioms
+| `GodFreedomImmortality.TriadToy.hA5R` | no | no | no | none |
+
+'GodFreedomImmortality.TriadToy.hFreedom' does not depend on any axioms
+| `GodFreedomImmortality.TriadToy.hFreedom` | no | no | no | none |
+
+'GodFreedomImmortality.TriadToy.hImmortality' does not depend on any axioms
+| `GodFreedomImmortality.TriadToy.hImmortality` | no | no | no | none |
+
+'GodFreedomImmortality.Universal.euclidean' does not depend on any axioms
+| `GodFreedomImmortality.Universal.euclidean` | no | no | no | none |
+
+'GodFreedomImmortality.Universal.reflexive' does not depend on any axioms
+| `GodFreedomImmortality.Universal.reflexive` | no | no | no | none |
+
+'GodFreedomImmortality.Universal.s5' does not depend on any axioms
+| `GodFreedomImmortality.Universal.s5` | no | no | no | none |
+
+'GodFreedomImmortality.Universal.symmetric' does not depend on any axioms
+| `GodFreedomImmortality.Universal.symmetric` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.WD.ofNat_ctorIdx' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.WD.ofNat_ctorIdx` | no | no | no | none |
+
+'GodFreedomImmortality.PracticalTriad.mk.inj' does not depend on any axioms
+| `GodFreedomImmortality.PracticalTriad.mk.inj` | no | no | no | none |
+
+'GodFreedomImmortality.PracticalTriad.mk.injEq' depends on axioms: [propext]
+| `GodFreedomImmortality.PracticalTriad.mk.injEq` | yes | no | no | none |
+
+'GodFreedomImmortality.PracticalTriad.mk.sizeOf_spec' does not depend on any axioms
+| `GodFreedomImmortality.PracticalTriad.mk.sizeOf_spec` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.WD.a.sizeOf_spec' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.WD.a.sizeOf_spec` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.WD.b.sizeOf_spec' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.WD.b.sizeOf_spec` | no | no | no | none |
+
+'GodFreedomImmortality.ContingencyCountermodel.WD.c.sizeOf_spec' does not depend on any axioms
+| `GodFreedomImmortality.ContingencyCountermodel.WD.c.sizeOf_spec` | no | no | no | none |
+
