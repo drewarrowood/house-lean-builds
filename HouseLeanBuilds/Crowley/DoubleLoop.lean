@@ -13,7 +13,7 @@ two exchanges sit symmetrically in the zodiac.
 Text: archive.org item `the-book-of-thoth-aleister-crowley` (a conversion of
 the 1944 text; the printed page numbers are not in the file, so the locators
 are section names and archive.org PDF page indices). Excerpt and URLs:
-`thoth-source-excerpt.md` in the lab of the maker.
+`docs/crowley-thoth-source-excerpt.md` in this repository.
 
 * Part One, "The Evidence for the Initiated Tradition of the Tarot", end of
   §4 (PDF p. 11): "Now Aries and Aquarius are on each side of Pisces, just as
