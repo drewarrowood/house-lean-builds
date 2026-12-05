@@ -1,5 +1,6 @@
 import HouseLeanBuilds.Crowley.Thoth
 import HouseLeanBuilds.LeMay.CombatRadius
+import HouseLeanBuilds.LeMay.Wind
 import HouseLeanBuilds.Mozart.FirstSpecies
 import HouseLeanBuilds.Newton.PrincipiaI1
 import HouseLeanBuilds.WuZetian.AxiomAudit

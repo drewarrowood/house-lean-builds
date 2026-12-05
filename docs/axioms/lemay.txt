@@ -24,9 +24,63 @@
 'HouseLeanBuilds.LeMay.cited_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
 | `HouseLeanBuilds.LeMay.cited_radius` | yes | yes | yes | none |
 
+'HouseLeanBuilds.LeMay.cited_stillAir_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.cited_stillAir_radius` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.enduranceCited_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.enduranceCited_eq` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.endurance_cited_nat' does not depend on any axioms
+| `HouseLeanBuilds.LeMay.endurance_cited_nat` | no | no | no | none |
+
 'HouseLeanBuilds.LeMay.false_nat' does not depend on any axioms
 | `HouseLeanBuilds.LeMay.false_nat` | no | no | no | none |
 
 'HouseLeanBuilds.LeMay.false_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
 | `HouseLeanBuilds.LeMay.false_radius` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.illustrative_wind_lt_cited' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.illustrative_wind_lt_cited` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.illustrative_wind_nat' does not depend on any axioms
+| `HouseLeanBuilds.LeMay.illustrative_wind_nat` | no | no | no | none |
+
+'HouseLeanBuilds.LeMay.illustrative_wind_radius' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.illustrative_wind_radius` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.illustrative_wind_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.illustrative_wind_time` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.radiusOfLegs_symm' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.radiusOfLegs_symm` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.radiusOfLegs_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.radiusOfLegs_time` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.stillAir_eq_combatRadius' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.stillAir_eq_combatRadius` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.windRadius_closed_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.windRadius_closed_form` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.windRadius_le_stillAir' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.windRadius_le_stillAir` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.windRadius_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.windRadius_pos` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.windRadius_stillAir' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.windRadius_stillAir` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.windRadius_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.windRadius_strictAnti` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.windRadius_strictAntiOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.windRadius_strictAntiOn` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.windRadius_symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.windRadius_symmetric` | yes | yes | yes | none |
+
+'HouseLeanBuilds.LeMay.windRadius_time' depends on axioms: [propext, Classical.choice, Quot.sound]
+| `HouseLeanBuilds.LeMay.windRadius_time` | yes | yes | yes | none |
 
