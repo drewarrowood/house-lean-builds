@@ -45,3 +45,69 @@
 'HouseLeanBuilds.Crowley.thoth_number_swap_only' depends on axioms: [propext]
 | `HouseLeanBuilds.Crowley.thoth_number_swap_only` | yes | no | no | none |
 
+'HouseLeanBuilds.Crowley.DoubleLoop.controlOffCentre_centre_distance' does not depend on any axioms
+| `HouseLeanBuilds.Crowley.DoubleLoop.controlOffCentre_centre_distance` | no | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.controlOffCentre_pairs' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.controlOffCentre_pairs` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.controlOffCentre_rejected' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.controlOffCentre_rejected` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.controlOffCentre_two_transpositions' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.controlOffCentre_two_transpositions` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.controlWide_rejected' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.controlWide_rejected` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.gd_matches_thoth_lean' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.gd_matches_thoth_lean` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.gd_strictly_increasing' does not depend on any axioms
+| `HouseLeanBuilds.Crowley.DoubleLoop.gd_strictly_increasing` | no | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.marseille_exactly_one_transposition' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.marseille_exactly_one_transposition` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.marseille_is_one_swap' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.marseille_is_one_swap` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.marseille_matches_thoth_lean' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.marseille_matches_thoth_lean` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.marseille_swap_pairs' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.marseille_swap_pairs` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.single_and_zero_swap_rejected' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.single_and_zero_swap_rejected` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.sortedTable_eq_gd' does not depend on any axioms
+| `HouseLeanBuilds.Crowley.DoubleLoop.sortedTable_eq_gd` | no | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.thoth_by_sign_is_marseille' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.thoth_by_sign_is_marseille` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.thoth_centres' does not depend on any axioms
+| `HouseLeanBuilds.Crowley.DoubleLoop.thoth_centres` | no | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.thoth_centres_opposite' does not depend on any axioms
+| `HouseLeanBuilds.Crowley.DoubleLoop.thoth_centres_opposite` | no | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.thoth_double_loop' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.thoth_double_loop` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.thoth_exactly_two_transpositions' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.thoth_exactly_two_transpositions` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.thoth_is_two_swaps' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.thoth_is_two_swaps` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.thoth_matches_thoth_lean' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.thoth_matches_thoth_lean` | yes | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.thoth_pairs_distance_two' does not depend on any axioms
+| `HouseLeanBuilds.Crowley.DoubleLoop.thoth_pairs_distance_two` | no | no | no | none |
+
+'HouseLeanBuilds.Crowley.DoubleLoop.thoth_swap_pairs' depends on axioms: [propext]
+| `HouseLeanBuilds.Crowley.DoubleLoop.thoth_swap_pairs` | yes | no | no | none |
+
