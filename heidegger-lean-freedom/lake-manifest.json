@@ -1,0 +1,16 @@
+{"version": "1.2.0",
+ "packagesDir": ".lake/packages",
+ "packages":
+ [{"url": "https://github.com/drewarrowood/god-freedom-immortality",
+   "type": "git",
+   "subDir": null,
+   "scope": "",
+   "rev": "3953154d21ad52dd8b90022bf08a25aa78e32487",
+   "name": "GodFreedomImmortality",
+   "manifestFile": "lake-manifest.json",
+   "inputRev": "3953154d21ad52dd8b90022bf08a25aa78e32487",
+   "inherited": false,
+   "configFile": "lakefile.toml"}],
+ "name": "«heidegger-lean-freedom»",
+ "lakeDir": ".lake",
+ "fixedToolchain": false}

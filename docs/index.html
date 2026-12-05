@@ -212,6 +212,13 @@ GodFreedomImmortality.ImmortalityPostulate</pre>
 <p class="hides"><strong>Does not show.</strong> That the legend, the attribution, or the symmetry reading is true.</p>
 <p><strong>Erratum.</strong> "Double loop" is not in the <cite>Book of Thoth</cite>. The text is: "just as if a loop were formed at one end of the ellipse to correspond exactly with the existing loop at the other end."</p>
 </article>
+
+<article class="card" id="formalization-heidegger">
+<h3>Heidegger — heidegger-lean-freedom</h3>
+<p>In this repository, as its own Lake package: <a href="https://github.com/drewarrowood/house-lean-builds/tree/main/heidegger-lean-freedom">heidegger-lean-freedom</a>. Axioms: <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/heidegger-lean-freedom/AXIOMS.md">AXIOMS.md</a>. It imports <a href="https://github.com/drewarrowood/god-freedom-immortality">god-freedom-immortality</a> at <code>3953154</code> and does not re-prove that package.</p>
+<p class="shows"><strong>Shows.</strong> Under Scott's axioms, with necessity read as truth at every world, that relation is an S5 frame and nothing is contingent, so no act is free as contingency (<code>no_free_as_contingency_of_scott</code>, <code>scott_universal_frame_is_s5_and_collapses</code>). A bare S5 frame is not enough; <code>s5_frame_alone_does_not_rule_out_contingency</code> is the Gödel package's two-cluster counterexample. A first term of a separate causal order — nothing prior to it — can sit in that same Scott package (<code>scott_collapse_admits_a_first_term</code>). Collapse does not imply that no such first term exists (<code>collapse_does_not_imply_spontaneity_absent</code>), and it does not produce one (<code>collapse_can_hold_with_no_first_term</code>). Being a first term does not make the occurrence contingent (<code>spontaneity_does_not_imply_contingency</code>). The collapse-implies-no-contingency steps and the causal-order steps depend on no axioms. The Scott steps use <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>. The bare-S5 counterexample uses <code>propext</code> only.</p>
+<p class="hides"><strong>Does not show.</strong> That Kant's freedom is spontaneity in this sense, or that Scott's axioms are true. Lean checks the steps, not the definitions, the premises, or the data.</p>
+</article>
 </section>
 
 <section id="axioms">
@@ -387,7 +394,7 @@ GodFreedomImmortality.ImmortalityPostulate</pre>
 <tr><td>Mao</td><td>An outsider writes the English claim before reading the Lean, then compare.</td><td>Proposal.</td></tr>
 <tr><td>Wittgenstein</td><td>The reply book. Strip the three names from Gödel's package and see what builds.</td><td>The book is linked. The stripping test was not run. The audit shows the two postulate definitions are not axioms.</td></tr>
 <tr><td>Hays</td><td>Double-entry: a fraudulent pair still balances.</td><td>Proposal.</td></tr>
-<tr><td>Heidegger</td><td>Correctness is not unconcealment. Freedom as spontaneity.</td><td>Proposal.</td></tr>
+<tr><td>Heidegger</td><td>Correctness is not unconcealment. Freedom as spontaneity.</td><td><a href="#formalization-heidegger">Built</a>, as a Lake package in this repository. The certificate does not show that the encoding is Kant's.</td></tr>
 <tr><td>Machiavelli</td><td>Rebuild the informal claim from the Lean alone.</td><td>Proposal. It is the collation test again.</td></tr>
 <tr><td>Réage</td><td>The certificate signs for the proof, not the author.</td><td>Proposal.</td></tr>
 <tr><td>Burton</td><td>Two blind formalizations of the same theorem; diff the statements.</td><td>Proposal.</td></tr>

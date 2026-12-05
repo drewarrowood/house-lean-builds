@@ -21,3 +21,27 @@ jobs:
             echo "found sorry in a house build"
             exit 1
           fi
+
+  heidegger-lean-freedom:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan
+        run: |
+          curl https://elan.lean-lang.org/elan-init.sh -sSf | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build
+        working-directory: heidegger-lean-freedom
+        run: lake build
+      - name: No sorry or admit
+        working-directory: heidegger-lean-freedom
+        run: |
+          if grep -RIn --include='*.lean' --exclude-dir=.lake -E '\b(sorry|admit)\b' .; then
+            echo "sorry or admit found"
+            exit 1
+          fi
+      - name: Axiom printout is current
+        working-directory: heidegger-lean-freedom
+        run: |
+          sh scripts/print-axioms.sh > /tmp/AXIOMS.md
+          diff -u AXIOMS.md /tmp/AXIOMS.md

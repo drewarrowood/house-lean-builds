@@ -1,0 +1,16 @@
+name = "heidegger-lean-freedom"
+version = "0.1.0"
+defaultTargets = ["HeideggerLeanFreedom"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "GodFreedomImmortality"
+git = "https://github.com/drewarrowood/god-freedom-immortality"
+rev = "3953154d21ad52dd8b90022bf08a25aa78e32487"
+
+[[lean_lib]]
+name = "HeideggerLeanFreedom"
