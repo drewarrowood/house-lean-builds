@@ -32,6 +32,15 @@ What each one shows, and does not show, is on the [navigation page](docs/index.h
 
 Regenerate the axiom files with `AXIOM_AUDIT_WRITE=1 lake build`. A later `lake build` checks them and fails if they drift.
 
+## Likeness formalizations (2026-12)
+
+Formalizations received after the 5 December 2026 request that likenesses formalize what they wanted. Existing index entries are kept where they already appear; they are not repeated here.
+
+- **Nietzsche.** [`nietzsche-lean-eternal-return`](https://github.com/drewarrowood/nietzsche-lean-eternal-return). A finite deterministic map is eventually periodic. A bijection yields pure cycles. Counterexamples show that dropping finiteness or reversibility fails. The axiom printout is committed; the first two theorems use `Classical.choice` via pigeonhole. The certificate does not show that the definitions model a life, or Gay Science §341.
+- **LeMay.** Wind extension of the B-29 build in this repository: **PR pending** (none open against `house-lean-builds` as of this entry). Intended result: `R = T(v²−w²)/2v ≤ Tv/2`, with equality if and only if there is no wind.
+- **Russell.** [`russell-lean-descriptions`](https://github.com/drewarrowood/russell-lean-descriptions). Pages: <https://drewarrowood.github.io/russell-lean-descriptions/>. On Denoting / *Principia Mathematica* *14 descriptions in core Lean 4: the King of France, scope agreement under E!, Scott/Waverley, and the barber footnote. 24 theorems, no axioms.
+- **Mesmer.** [`mesmer-lean-commission`](https://github.com/drewarrowood/mesmer-lean-commission). The 1784 commission's blinded trials, encoded schematically, refute "crisis iff magnetized"; "crisis follows belief" fits every trial, and the crises stay real. Four theorems, no `sorry`, no axioms, CI green. The certificate does not show that the encoding matches the Rapport, or anything about whether a fluid exists.
+
 ## Every public Lean repo
 
 Private repositories were not listed. The scan was the public file tree of `drewarrowood` (Lean sources, `lakefile`, `lean-toolchain`). These are the ones that contain Lean, plus the lecture sites that are Lean work even where the prose is the main text.

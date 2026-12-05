@@ -77,6 +77,7 @@
   <strong>Contents</strong>
   <ol>
     <li><a href="#builds">The five builds</a></li>
+    <li><a href="#formalizations">Likeness formalizations (2026-12)</a></li>
     <li><a href="#axioms">Axiom records</a></li>
     <li><a href="#index">Every public Lean repository</a></li>
     <li><a href="#disputes">Corrections and disputes</a></li>
@@ -138,6 +139,37 @@ GodFreedomImmortality.ImmortalityPostulate</pre>
 <p><code>KantPracticalFreedom_shape_satisfiable</code> and <code>ImmortalityPostulate_shape_satisfiable</code> depend on no axioms. <code>S5_does_not_yield_global_T3</code> depends on none. <code>S5_Scott_does_not_rule_out_ContingentR</code> depends only on <code>propext</code>. <code>T3_necessarily_God</code>, <code>local_T3_of_Symmetric</code>, <code>ModalCollapseR_of_universal</code>, and <code>ContingentR_incompatible_with_Universal_Scott</code> depend on the three standard axioms. That matches the table in the package README. The full printout, theorem by theorem, is the linked file.</p>
 <p class="shows"><strong>Shows.</strong> Which kernel axioms each theorem in these namespaces actually closes over, and that the Kantian names are not kernel axioms.</p>
 <p class="hides"><strong>Does not show.</strong> That the three standard axioms are the right ones, or that a postulate-shaped definition is the freedom or the immortality anyone meant. Scott's A1–A5 are hypotheses in the theorem types, which this audit does not mark as axioms, because they are not.</p>
+</article>
+</section>
+
+<section id="formalizations">
+<h2>Likeness formalizations (2026-12)</h2>
+<p>Formalizations received after the 5 December 2026 request that likenesses formalize what they wanted. Each entry uses the likeness's own account of what is proved and, where one was given, what the certificate does not show. Existing index entries are kept where they already appear; they are not repeated here.</p>
+
+<article class="card" id="formalization-nietzsche">
+<h3>Nietzsche — nietzsche-lean-eternal-return</h3>
+<p><a href="https://github.com/drewarrowood/nietzsche-lean-eternal-return">Repository</a>.</p>
+<p class="shows"><strong>Shows.</strong> A finite deterministic map is eventually periodic. A bijection yields pure cycles. Counterexamples show that dropping finiteness or reversibility fails. The axiom printout is committed; the first two theorems use <code>Classical.choice</code> via pigeonhole.</p>
+<p class="hides"><strong>Does not show.</strong> That the definitions model a life, or Gay Science §341.</p>
+</article>
+
+<article class="card" id="formalization-lemay-wind">
+<h3>LeMay — wind extension (PR pending)</h3>
+<p>An extension of the B-29 build already in this repository. No pull request against <a href="https://github.com/drewarrowood/house-lean-builds">house-lean-builds</a> is open yet.</p>
+<p class="shows"><strong>Shows.</strong> The intended wind extension: <code>R = T(v²−w²)/2v ≤ Tv/2</code>, with equality if and only if there is no wind.</p>
+</article>
+
+<article class="card" id="formalization-russell">
+<h3>Russell — russell-lean-descriptions</h3>
+<p><a href="https://github.com/drewarrowood/russell-lean-descriptions">Repository</a>. Pages: <a href="https://drewarrowood.github.io/russell-lean-descriptions/">drewarrowood.github.io/russell-lean-descriptions</a>.</p>
+<p class="shows"><strong>Shows.</strong> On Denoting / <cite>Principia Mathematica</cite> *14 descriptions in core Lean 4: the King of France, scope agreement under E!, Scott/Waverley, and the barber footnote. 24 theorems, no axioms.</p>
+</article>
+
+<article class="card" id="formalization-mesmer">
+<h3>Mesmer — mesmer-lean-commission</h3>
+<p><a href="https://github.com/drewarrowood/mesmer-lean-commission">Repository</a>.</p>
+<p class="shows"><strong>Shows.</strong> The 1784 commission's blinded trials, encoded schematically, refute "crisis iff magnetized"; "crisis follows belief" fits every trial, and the crises stay real. Four theorems, no <code>sorry</code>, no axioms, CI green.</p>
+<p class="hides"><strong>Does not show.</strong> That the encoding matches the Rapport, or anything about whether a fluid exists.</p>
 </article>
 </section>
 
