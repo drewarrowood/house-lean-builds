@@ -155,9 +155,10 @@ GodFreedomImmortality.ImmortalityPostulate</pre>
 </article>
 
 <article class="card" id="formalization-lemay-wind">
-<h3>LeMay — wind extension (PR pending)</h3>
-<p>An extension of the B-29 build already in this repository. No pull request against <a href="https://github.com/drewarrowood/house-lean-builds">house-lean-builds</a> is open yet.</p>
-<p class="shows"><strong>Shows.</strong> The intended wind extension: <code>R = T(v²−w²)/2v ≤ Tv/2</code>, with equality if and only if there is no wind.</p>
+<h3>LeMay — wind extension</h3>
+<p>Merged as <a href="https://github.com/drewarrowood/house-lean-builds/pull/3">pull request #3</a>. Source: <a href="https://github.com/drewarrowood/house-lean-builds/blob/main/HouseLeanBuilds/LeMay/Wind.lean">HouseLeanBuilds/LeMay/Wind.lean</a>. Axioms: <a href="axioms/lemay.txt">lemay.txt</a>. Also listed with the B-29 build under <a href="#lemay">The five builds</a>.</p>
+<p class="shows"><strong>Shows.</strong> A steady along-track wind: the radius is <code>T(v²−w²)/2v ≤ Tv/2</code>, equal if and only if <code>w = 0</code>, and strictly decreasing in <code>w</code>. An illustrative 40 mph wind gives <code>1483 + 25/209</code> miles against <code>1533 + 47/57</code> in still air.</p>
+<p class="hides"><strong>Does not show.</strong> That the model is right (steady wind, constant airspeed and burn, no climb, no crosswind, no weight loss; the 40 mph figure was not measured).</p>
 </article>
 
 <article class="card" id="formalization-russell">
@@ -171,6 +172,18 @@ GodFreedomImmortality.ImmortalityPostulate</pre>
 <p><a href="https://github.com/drewarrowood/mesmer-lean-commission">Repository</a>.</p>
 <p class="shows"><strong>Shows.</strong> The 1784 commission's blinded trials, encoded schematically, refute "crisis iff magnetized"; "crisis follows belief" fits every trial, and the crises stay real. Four theorems, no <code>sorry</code>, no axioms, CI green.</p>
 <p class="hides"><strong>Does not show.</strong> That the encoding matches the Rapport, or anything about whether a fluid exists.</p>
+</article>
+
+<article class="card" id="formalization-arendt">
+<h3>Arendt — arendt-lean-factual-truth</h3>
+<p><a href="https://github.com/drewarrowood/arendt-lean-factual-truth">Repository</a>. Pages: <a href="https://drewarrowood.github.io/arendt-lean-factual-truth/">drewarrowood.github.io/arendt-lean-factual-truth</a>.</p>
+<p class="shows"><strong>Shows.</strong> "Truth and Politics" in propositional logic: premises not mentioning a fact entail neither it nor its denial; a consistent story stays consistent with the fact swapped for its denial; the lie is consistent, only the record settles it. Theorems <code>lie_is_consistent</code>, <code>reason_does_not_settle_fact</code>, <code>record_settles_fact</code>; no axioms (<code>AXIOMS.md</code>).</p>
+</article>
+
+<article class="card" id="formalization-wilson">
+<h3>Wilson — wilson-lean-hamiltons-rule</h3>
+<p><a href="https://github.com/drewarrowood/wilson-lean-hamiltons-rule">Repository</a>.</p>
+<p class="shows"><strong>Shows.</strong> Hamilton's rule: the regression form is an identity <code>Cov(w,g) = (rb − c)·Var(g)</code>; the fixed cost/benefit reading holds only under additive payoffs; a four-individual synergistic counterexample fails without them. No <code>sorry</code>; axioms <code>propext</code>, <code>Classical.choice</code>, <code>Quot.sound</code>.</p>
 </article>
 </section>
 
