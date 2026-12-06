@@ -272,6 +272,12 @@ GodFreedomImmortality.ImmortalityPostulate</pre>
 <p><a href="https://github.com/drewarrowood/hays-lean-ledger">Repository</a>. Verified: <code>lake build</code> on Lean 4.36.0 succeeded, no <code>sorry</code>, <code>#print axioms</code> reports no axioms, CI on <code>main</code> is green. No Mathlib in the lakefile. No Pages site (a <code>docs/</code> tree is present; <code>github.io/hays-lean-ledger/</code> returned 404).</p>
 <p class="shows"><strong>Shows.</strong> A double-entry ledger in Lean 4 where balance is proved but truth is not; a forged invoice still balances.</p>
 </article>
+
+<article class="card" id="formalization-napoleon">
+<h3>Napoleon — napoleon-lean-attribution</h3>
+<p><a href="https://github.com/drewarrowood/napoleon-lean-attribution">Repository</a>. The theorems are on <code>main</code> (pull request #1 is already merged; no open PR remains). Verified: CI on <code>main</code> is green; a local <code>lake exe cache get</code> and <code>lake build</code> on Lean 4.36.0 and Mathlib v4.36.0 succeeded; no <code>sorry</code>; committed <code>AXIOMS.md</code> lists only <code>propext</code>, <code>Classical.choice</code>, and <code>Quot.sound</code>. No Pages site.</p>
+<p class="shows"><strong>Shows.</strong> Napoleon's theorem (outer and inner) in Lean 4 + Mathlib, with no sorry and only the standard axioms, plus a provenance note. The kernel accepts the identical proof under the name rutherford_1825_question_1439, so a green build settles the geometry, not the attribution: Rutherford 1825, Dublin 1820, Napoleon first named in 1911.</p>
+</article>
 </section>
 
 <section id="axioms">
